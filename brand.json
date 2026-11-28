@@ -1,0 +1,19 @@
+{
+  "owner": "Petros AI-Tech Agency",
+  "short": "PETROS AI-TECH",
+  "copyright_year": 2026,
+  "copyright_line": "© 2026 Petros AI-Tech Agency. All rights reserved.",
+  "produced_by": "Petros AI-Tech Agency",
+  "watermark_text": "PETROS AI-TECH AGENCY",
+  "watermark_image": null,
+  "watermark_position": "bottom-right",
+  "watermark_opacity": 0.55,
+  "watermark_width_ratio": 0.2,
+  "contact": {
+    "email": "petrosaitechagency@gmail.com",
+    "instagram": "@Petrosaitechagency",
+    "facebook": "Petrosaitechagency",
+    "tiktok": "@Petrosaitechagency"
+  },
+  "accent_rgb": [212, 175, 55]
+}

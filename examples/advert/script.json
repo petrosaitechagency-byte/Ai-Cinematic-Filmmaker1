@@ -1,0 +1,30 @@
+{
+  "title": "Zuma Jollof Spice — \"Party Jollof, Any Day\"",
+  "format": "advert",
+  "writer": "Petros AI-Tech Agency",
+  "spot": {
+    "brand": "Zuma Foods (fictional brand)",
+    "product": "Zuma Jollof Spice Mix, 50 g sachet",
+    "duration": 30,
+    "version": "Hero :30 — 9:16 + 16:9",
+    "platforms": ["TikTok", "Instagram Reels", "YouTube pre-roll", "TV"],
+    "objective": "Launch awareness + first purchase among 22–40 urban home cooks",
+    "audience": "Young Lagos and Accra professionals who cook on weeknights",
+    "key_message": "Party-standard jollof flavour in 30 minutes, on any ordinary day.",
+    "framework": "PAS — Problem, Agitate, Solve",
+    "cta": "Grab Zuma at your nearest store — #PartyJollofAnyDay",
+    "mandatories": ["Pack shot for at least 3 seconds", "Logo end card", "'Serving suggestion' super on the plated shot"]
+  },
+  "rows": [
+    {"time": "0:00–0:02", "video": "HOOK. Extreme close-up: a pot lid lifts, steam bursts toward the lens, revealing glossy red-orange jollof. Hard cut on the bass hit.", "audio": "SFX: lid clank + sizzle. MUSIC: Afrobeats drum hit.", "super": ""},
+    {"time": "0:02–0:07", "video": "PROBLEM. Tuesday night. TOLU (late 20s) stares into a sad, pale pot of rice. Her flatmate peeks over her shoulder and winces.", "audio": "FLATMATE (deadpan): \"Na white rice with ambition be this?\"", "super": ""},
+    {"time": "0:07–0:12", "video": "AGITATE. Quick cuts: phone showing a friend's wedding-party jollof; Tolu sighing; the clock reading 7:42 PM.", "audio": "VO (warm, playful): \"Party jollof shouldn't need a party.\"", "super": ""},
+    {"time": "0:12–0:22", "video": "SOLVE. Tolu tears a Zuma sachet; red spice cascades into the pot in slow motion. Fast montage: stir, simmer, smoky bottom pot. The colour deepens.", "audio": "MUSIC builds. SFX: sachet tear, sizzle, wooden spoon scrape.", "super": "30 minutes. That's it."},
+    {"time": "0:22–0:26", "video": "PAYOFF. The flatmate takes a bite, closes her eyes, does a tiny involuntary shoulder dance. Tolu smirks.", "audio": "FLATMATE (mouth full): \"Who is getting married?\"", "super": "Serving suggestion"},
+    {"time": "0:26–0:30", "video": "PACK SHOT + END CARD. Sachet beside a steaming plate on a vibrant ankara tablecloth. Logo animates in.", "audio": "VO: \"Zuma Jollof Spice. Party jollof, any day.\" MUSIC: sting.", "super": "ZUMA logo · #PartyJollofAnyDay · Available in stores"}
+  ],
+  "cutdowns": [
+    {"duration": 15, "notes": "Hook 0:00–0:02 → Solve montage → Payoff line → Pack shot."},
+    {"duration": 6, "notes": "Bumper: steam hook → spice cascade → pack shot + tagline."}
+  ]
+}

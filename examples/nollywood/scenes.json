@@ -1,0 +1,4 @@
+[
+  {"scene_id": "scene_01", "seconds": 30, "environment_id": "study_night", "time_of_day": "night", "pacing": "dialogue", "mood": "tense discovery"},
+  {"scene_id": "scene_02", "seconds": 30, "environment_id": "parlour_day", "time_of_day": "late afternoon", "pacing": "nollywood", "mood": "public confrontation"}
+]

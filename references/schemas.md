@@ -1,174 +1,118 @@
-# Epic Cinema — Data & Continuity Schemas
+# Data Schemas
 
-Use these exact JSON structures for `series_memory.json`, `bible.json`, and `beats.json` so assets, episodes, and `scripts/` stay 100% deterministic.
+*Epic Cinema Pro · © 2026 Petros AI-Tech Agency. All rights reserved.*
 
----
+Complete working examples: `examples/nollywood/` (bible, scenes, beats, script),
+`examples/bollywood/`, `examples/hollywood/`, `examples/advert/`.
 
-## 1. `series_memory.json` (Rolling Canon Ledger — Zero Context Drift)
+## `script.json`, narrative formats (nollywood / hollywood / bollywood)
+
 ```json
 {
-  "premise_and_tone": "Grounded modern corporate-family betrayal drama; calm restrained performances, no melodrama.",
-  "episode_recaps": [
-    "Episode 1: Marcus secretly forged the clinic deed; Denise discovered the mismatched signature on the closing copy.",
-    "Episode 2: Kiara warned Denise in the church parking lot; Mama Ruth collapsed after seeing the eviction notice."
-  ],
-  "active_plot_threads": [
-    "Denise holds the notarized original deed hidden in her coat lining.",
-    "Marcus does not yet know Kiara switched sides."
-  ],
-  "user_directives": [
-    "Keep Denise calm and calculating, never screaming.",
-    "Servant and junior staff lines must sound quiet, hesitant, and deferential.",
-    "Reuse Episode 1 & 2 character/outfit sheets verbatim in Episode 3."
-  ]
+  "title": "…", "format": "nollywood", "genre": "…", "logline": "…",
+  "languages": ["English", "Nigerian Pidgin", "Igbo"], "writer": "Petros AI-Tech Agency",
+  "runtime": "…", "rating": "PG-13", "synopsis": "…",
+  "cast": [{"name": "Adaeze Obiora", "description": "early 30s, …"}],
+  "scenes": [{
+    "number": 1, "int_ext": "INT", "location": "Obiora mansion, Chief's study", "time": "NIGHT",
+    "characters": ["Adaeze"], "costume_notes": ["…"], "props": ["…"], "mood": "…",
+    "elements": [
+      {"type": "action", "text": "…"},
+      {"type": "dialogue", "character": "Adaeze", "parenthetical": "whispering", "extension": "V.O.",
+       "language": "Igbo", "text": "…", "script_native": "(optional, e.g. Devanagari)", "translation": "…"},
+      {"type": "shot", "text": "CLOSE ON the signature"},
+      {"type": "transition", "text": "CUT TO:"},
+      {"type": "song", "title": "…", "situation": "…", "mood": "…", "picturisation": "…",
+       "locations": "…", "choreography": "…", "lyrics": ["original lines"], "lyrics_translation": ["…"]},
+      {"type": "interval"},
+      {"type": "note", "text": "…"}
+    ]
+  }]
 }
 ```
 
----
-
-## 2. `bible.json` (Locked Cast, Multi-Outfit Sheets, Environments & Props)
-Every character gets one `base_sheet_url` (`<char_id>__base.png`), and **each outfit gets its own `sheet_url`** (`<char_id>__<outfit_id>.png`) generated from that base face at `1K` resolution on ChatGPT Image 2.5.
+## `script.json`, advert
 
 ```json
 {
-  "title": "The Silent Heir",
-  "visual_style": "Hyperrealistic live-action 35mm film cinematography, real human actors, photorealistic skin and fabric textures, shallow depth of field, high-contrast natural lighting",
-  "characters": [
-    {
-      "id": "denise",
-      "name": "Denise Okafor",
-      "appearance": "Early 30s Black woman, poised sharp features, warm dark brown skin, sleek low bun, subtle gold stud earrings, medium build",
-      "voice": "Calm controlled mezzo-soprano, measured deliberate cadence",
-      "base_sheet_url": ""
-    },
-    {
-      "id": "bola",
-      "name": "Bola (Housekeeper)",
-      "appearance": "Mid-40s West African woman, tired gentle eyes, neat braided hair under dark scarf, modest build",
-      "voice": "Soft humble low-volume alto, polite deferential cadence",
-      "base_sheet_url": ""
-    }
-  ],
-  "outfits": [
-    {
-      "id": "denise_navy_blazer",
-      "character_id": "denise",
-      "description": "Tailored navy wool blazer over crisp ivory silk blouse, slim wristwatch",
-      "scenes": ["scene_01"],
-      "sheet_url": ""
-    },
-    {
-      "id": "bola_apron",
-      "character_id": "bola",
-      "description": "Neat muted grey cotton dress with clean dark linen house apron",
-      "scenes": ["scene_01"],
-      "sheet_url": ""
-    }
-  ],
-  "environments": [
-    {
-      "id": "study_night",
-      "name": "Executive Study at Night",
-      "time_of_day": "night",
-      "lighting_lock": "Warm brass desk lamp key light against deep cool moonlight through rain-streaked curtains",
-      "description": "Dark walnut executive study, leather desk blotter, tall bookshelves, heavy drapery"
-    }
-  ],
-  "props": [
-    {
-      "id": "deed_envelope",
-      "name": "Wax-Sealed Cream Deed Envelope",
-      "description": "Thick cream legal envelope with a cracked burgundy wax seal and visible notary stamp",
-      "scenes": ["scene_01"]
-    }
-  ]
+  "title": "…", "format": "advert", "writer": "…",
+  "spot": {"brand": "…", "product": "…", "duration": 30, "version": "…", "platforms": ["TikTok"],
+           "objective": "…", "audience": "…", "key_message": "…", "framework": "PAS",
+           "cta": "…", "mandatories": ["…"]},
+  "rows": [{"time": "0:00–0:02", "video": "…", "audio": "…", "super": "…"}],
+  "cutdowns": [{"duration": 15, "notes": "…"}]
 }
 ```
 
----
-
-## 3. `beats.json` (`2×2` Four-Panel · `10s` Beats)
-- **`duration`:** strictly `10` seconds per beat (`6` beats = `60s`, `30` beats = `5m`, `720` beats = `2h`).
-- **`cuts`:** strictly **4 cuts** (`panel` `1..4`, `position` = `top-left` | `top-right` | `bottom-left` | `bottom-right`).
-- **`shot_type`:** `Medium Wide` | `Over-the-Shoulder` | `Medium Close-Up` | `Close-Up`.
-- **`audio_mode`:** `on_camera` | `silent_reaction` | `offscreen_l_cut` *(face-free prop/env ONLY)* | `offscreen_j_cut` *(face-free prop/env ONLY)*.
+## `bible.json`
 
 ```json
 {
-  "beats": [
-    {
-      "beat_id": "beat_001",
-      "episode": 1,
-      "scene_id": "scene_01",
-      "environment_id": "study_night",
-      "time_of_day": "night",
-      "active_character_ids": ["denise", "bola"],
-      "character_outfits": {
-        "denise": "denise_navy_blazer",
-        "bola": "bola_apron"
-      },
-      "active_prop_ids": ["deed_envelope"],
-      "duration": 10,
-      "storyboard_grid_url": "",
-      "cuts": [
-        {
-          "panel": 1,
-          "position": "top-left",
-          "time_range": "0.0s-2.5s",
-          "shot_type": "Medium Wide",
-          "dramatic_function": "hook",
-          "action": "Bola steps timidly inside the dimly lit study doorway in 3/4 profile facing right, head slightly bowed, holding the cream envelope toward Denise seated at the desk.",
-          "audio_mode": "on_camera",
-          "speaker_id": "bola",
-          "speech_text": "Ma'am... this arrived from the bank just now.",
-          "delivery": "quiet hesitant respectful voice, soft apologetic cadence, humble deferential tone",
-          "micro_expression": "Bola keeps eyes respectfully lowered toward the envelope; Denise stays silent with lips closed",
-          "sfx": "Soft footsteps on hardwood, rain tapping glass"
-        },
-        {
-          "panel": 2,
-          "position": "top-right",
-          "time_range": "2.5s-5.0s",
-          "shot_type": "Close-Up",
-          "dramatic_function": "status_trap",
-          "action": "Tight close-up on the wax-sealed cream deed envelope sliding onto the leather desk blotter under warm lamp light (no faces visible).",
-          "audio_mode": "offscreen_l_cut",
-          "speaker_id": "bola",
-          "speech_text": "The courier said... Mr. Marcus must not see it.",
-          "delivery": "hushed trembling deferential whisper, cautious quiet cadence",
-          "micro_expression": "Bola's fingers tremble slightly releasing the paper corner",
-          "sfx": "Crisp paper sliding on leather"
-        },
-        {
-          "panel": 3,
-          "position": "bottom-left",
-          "time_range": "5.0s-7.5s",
-          "shot_type": "Medium Close-Up",
-          "dramatic_function": "escalation",
-          "action": "3/4 profile of Denise angled left looking up from the envelope toward Bola, fingers resting firmly on the broken wax seal.",
-          "audio_mode": "on_camera",
-          "speaker_id": "denise",
-          "speech_text": "Lock the front gate. Say nothing to anyone.",
-          "delivery": "low calm controlled voice, steady deliberate cadence, quiet steel authority",
-          "micro_expression": "Eyes narrow with cold clarity, subtle poised nod",
-          "sfx": "Low room tone, distant muffled thunder"
-        },
-        {
-          "panel": 4,
-          "position": "bottom-right",
-          "time_range": "7.5s-10.0s",
-          "shot_type": "Close-Up",
-          "dramatic_function": "cliffhanger",
-          "action": "3/4 profile close-up of Bola nodding submissively with eyes downcast toward the floor before turning toward the hallway.",
-          "audio_mode": "silent_reaction",
-          "speaker_id": "",
-          "speech_text": "",
-          "delivery": "",
-          "micro_expression": "Lips firmly closed and sealed tight, worried shallow exhale, eyes glistening nervously",
-          "sfx": "Heavy study door latch clicking softly"
-        }
-      ]
-    }
-  ]
+  "title": "…", "industry": "nollywood", "genre": "…", "languages": ["…"], "rating": "PG-13",
+  "visual_style": {"medium": "…", "look": "…", "camera_and_lens": "…", "film_stock": "…",
+                   "grade": "…", "color_palette": ["…"], "aspect_ratio": "16:9"},
+  "characters": [{
+    "id": "adaeze", "name": "…", "role": "…", "age": "…", "gender": "…", "ethnicity": "…",
+    "skin_tone": "…Monk 8, warm red-gold undertone…", "face": "…", "eyes": "…", "nose": "…", "lips": "…",
+    "hair": "…", "facial_hair": "…", "build": "…", "height": "…", "distinguishing_marks": "…", "makeup": "…",
+    "appearance": "(optional free text)",
+    "voice": {"timbre": "…", "pitch": "…", "accent": "…", "pace": "…", "signature": "…"},
+    "default_outfit_id": "…",
+    "base_sheet_url": "(written by generate_images.py)", "expression_sheet_url": "…"
+  }],
+  "costumes": [{"id": "…", "character_id": "…", "name": "…", "description": "…", "fabric": "…",
+                "colors": "…", "accessories": "…", "footwear": "…", "hair_and_makeup": "…",
+                "condition": "pristine", "scenes": ["scene_01"], "sheet_url": ""}],
+  "props": [{"id": "…", "name": "…", "description": "…", "materials": "…", "condition": "…",
+             "hero": true, "sheet_url": ""}],
+  "locations": [{"id": "…", "name": "…", "description": "…", "geography": "…", "architecture": "…",
+                 "set_dressing": "…", "sheet_url": ""}],
+  "environments": [{"id": "…", "location_id": "…", "name": "…", "time_of_day": "night",
+                    "weather": "…", "lighting_lock": "…", "description": "…", "sheet_url": ""}]
 }
+```
+
+`outfits` is accepted as an alias of `costumes` (v1 projects). Every `*_url` field may get a
+`*_url_remote` twin (the host URL); the local file is the master copy.
+
+## `scenes.json` (input to `plan_beats.py`)
+
+```json
+[{"scene_id": "scene_01", "seconds": 30, "environment_id": "study_night", "time_of_day": "night",
+  "pacing": "dialogue", "mood": "tense discovery", "lighting_recipe": "…"}]
+```
+
+`pacing`: hollywood · nollywood · bollywood · advert · song · action · dialogue · documentary.
+
+## `beats.json`
+
+```json
+{
+  "video_tool": "kling-4.0", "industry": "nollywood", "target_seconds": 60,
+  "beats": [{
+    "beat_id": "beat_001", "scene_id": "scene_01", "duration": 15, "video_tool": "kling-4.0",
+    "storyboard": {"mode": "keyframes", "grid": "2x2"},
+    "environment_id": "study_night", "time_of_day": "night", "lighting_recipe": "…", "mood": "…",
+    "active_character_ids": ["adaeze"], "character_outfits": {"adaeze": "adaeze_mourning"},
+    "active_prop_ids": ["forged_will"], "dramatic_function": "hook", "hook_candidate": false,
+    "cuts": [{
+      "panel": 1, "position": "top-left", "start": 0.0, "end": 3.8, "time_range": "0.0s-3.8s",
+      "word_budget": 9, "shot_size": "Wide", "angle": "eye-level", "lens_mm": 32,
+      "movement": "slow push-in", "action": "…", "eyeline": "…", "micro_expression": "…",
+      "audio_mode": "on_camera | silent_reaction | offscreen_vo | narration | song | ambient",
+      "speaker_id": "adaeze", "speech_text": "…", "language": "English", "delivery": "…", "sfx": "…"
+    }]
+  }]
+}
+```
+
+Rules: `offscreen_vo` only on shots whose action says there's no face in frame (for example "no faces
+in frame"). `dramatic_function`: hook, status_trap, escalation, turn, reveal, confrontation, climax,
+cliffhanger, resolution.
+
+## `series_memory.json`
+
+```json
+{"premise_and_tone": "…", "episode_recaps": ["Episode 1: …"], "active_plot_threads": ["…"],
+ "user_directives": ["Keep Adaeze calm, never screaming."]}
 ```

@@ -1,0 +1,85 @@
+{
+  "title": "The Last Will of Chief Obiora",
+  "industry": "nollywood",
+  "genre": "Family inheritance drama / thriller",
+  "logline": "When a Lagos shipping magnate dies, his overlooked daughter discovers the will everyone is fighting over is a forgery — and the only witness to the real one is the housekeeper who raised her.",
+  "languages": ["English", "Nigerian Pidgin", "Igbo", "Yoruba"],
+  "rating": "PG-13",
+  "visual_style": {
+    "medium": "Hyperrealistic live-action cinema, real Nigerian actors",
+    "look": "New Nollywood prestige drama: rich warm interiors, controlled contrast, glossy but grounded",
+    "camera_and_lens": "Large-format digital cinema camera, anamorphic-style 2.39 feel inside a 16:9 frame, shallow depth of field",
+    "film_stock": "soft halation on practical lights, fine grain",
+    "grade": "warm amber skin, deep teal shadows, rich gold accents; exposure set for deep skin first",
+    "color_palette": ["mahogany brown", "antique gold", "deep teal", "ivory", "burgundy"],
+    "aspect_ratio": "16:9"
+  },
+  "characters": [
+    {
+      "id": "adaeze",
+      "name": "Adaeze Obiora",
+      "role": "Protagonist — the overlooked daughter",
+      "age": "early 30s",
+      "gender": "woman",
+      "ethnicity": "Igbo Nigerian",
+      "skin_tone": "deep brown, Monk scale 8, warm red-gold undertone, even complexion",
+      "face": "oval face, high defined cheekbones, strong brow bone, small beauty mark under left eye",
+      "eyes": "almond-shaped dark brown eyes, steady and watchful",
+      "nose": "broad soft nose bridge",
+      "lips": "full lips, natural berry tone",
+      "hair": "4C natural hair in a sleek low bun with laid edges",
+      "build": "5'7\" (170 cm), slim-athletic, upright posture",
+      "distinguishing_marks": "thin gold wristwatch she never removes (her father's)",
+      "makeup": "minimal matte, defined brows",
+      "voice": {"timbre": "warm controlled mezzo", "accent": "educated Lagos English, Igbo cadence when emotional", "pace": "measured, deliberate", "signature": "goes quieter, not louder, when angry"},
+      "default_outfit_id": "adaeze_mourning"
+    },
+    {
+      "id": "emeka",
+      "name": "Emeka Obiora",
+      "role": "Antagonist — the favoured half-brother",
+      "age": "late 30s",
+      "gender": "man",
+      "ethnicity": "Igbo Nigerian",
+      "skin_tone": "rich medium-deep brown, Monk scale 7, neutral-olive undertone",
+      "face": "square jaw, close-cropped beard with sharp line-up, faint scar through right eyebrow",
+      "eyes": "deep-set dark eyes, heavy lids, rarely blinks",
+      "hair": "low fade, waves",
+      "build": "6'1\" (185 cm), broad shoulders, heavy-set, about 100 kg",
+      "voice": {"timbre": "deep resonant baritone", "accent": "polished British-Nigerian", "pace": "slow, condescending", "signature": "smiles while threatening"},
+      "default_outfit_id": "emeka_agbada"
+    },
+    {
+      "id": "mama_bisi",
+      "name": "Mama Bisi",
+      "role": "Housekeeper of 30 years — the only witness",
+      "age": "early 60s",
+      "gender": "woman",
+      "ethnicity": "Yoruba Nigerian",
+      "skin_tone": "dark brown, Monk scale 9, cool undertone, soft laugh lines",
+      "face": "round kind face, tribal marks (two short vertical lines) on each cheek",
+      "eyes": "tired gentle eyes, slightly hooded",
+      "hair": "grey hair under a neatly tied ankara head-wrap",
+      "build": "5'3\" (160 cm), plump, slightly stooped",
+      "voice": {"timbre": "soft husky alto", "accent": "Yoruba-accented English and Pidgin", "pace": "slow, careful", "signature": "deferential to Emeka, maternal to Adaeze"},
+      "default_outfit_id": "bisi_house"
+    }
+  ],
+  "costumes": [
+    {"id": "adaeze_mourning", "character_id": "adaeze", "name": "mourning outfit", "description": "tailored black crepe sheath dress with long sleeves, black lace gele tied low, small gold studs", "fabric": "matte crepe, French lace", "colors": "black, gold accents", "footwear": "black low block heels", "condition": "pristine", "scenes": ["scene_01", "scene_02"]},
+    {"id": "emeka_agbada", "character_id": "emeka", "name": "burial agbada", "description": "voluminous ivory agbada with heavy gold embroidery at the neck, matching fila cap, coral bead bracelet", "fabric": "brocade (aso-oke style)", "colors": "ivory, antique gold", "accessories": "coral beads, gold signet ring on right hand", "condition": "pristine", "scenes": ["scene_01"]},
+    {"id": "bisi_house", "character_id": "mama_bisi", "name": "house uniform", "description": "faded indigo adire wrapper and matching blouse, ankara head-wrap in mustard and blue, plain rubber slippers", "fabric": "cotton adire", "colors": "indigo, mustard", "condition": "clean but worn", "scenes": ["scene_01", "scene_02"]}
+  ],
+  "props": [
+    {"id": "forged_will", "name": "The forged will", "description": "three-page typed legal will in a cream folder, embossed law-firm seal, a signature in blue ink that slants the wrong way", "materials": "heavy cream paper, cardboard folder", "condition": "crisp", "hero": true},
+    {"id": "chief_watch", "name": "Chief's wristwatch", "description": "thin vintage gold dress watch with a cracked crystal at 4 o'clock", "materials": "gold, leather strap", "condition": "worn", "hero": true},
+    {"id": "family_portrait", "name": "Family portrait", "description": "large framed oil portrait of Chief Obiora in red chieftaincy cap", "hero": false}
+  ],
+  "locations": [
+    {"id": "obiora_mansion", "name": "Obiora mansion, Ikoyi, Lagos", "description": "1990s Lagos-luxury mansion: marble floors, mahogany panelling, gold fixtures, tall windows to a palm-lined compound", "geography": "Ikoyi, Lagos, tropical", "architecture": "colonial-modern hybrid, double-height living room, curved staircase", "set_dressing": "funeral wreaths, framed photographs, carved Igbo ikenga figure, plastic-covered dining chairs for guests"}
+  ],
+  "environments": [
+    {"id": "study_night", "location_id": "obiora_mansion", "name": "Chief's study at night", "time_of_day": "night", "weather": "harmattan haze outside", "lighting_lock": "single green-shaded brass desk lamp as key (3200K), cool moonlight through blinds as rim (5600K), deep shadows, 4:1 key-to-fill", "description": "wood-panelled study, leather chair, desk with the cream folder, the family portrait on the wall"},
+    {"id": "parlour_day", "location_id": "obiora_mansion", "name": "Main parlour, wake-keeping day", "time_of_day": "late afternoon", "weather": "hot, hazy", "lighting_lock": "warm golden window light from camera left (4300K), soft bounce fill, gold practicals", "description": "double-height parlour full of mourners' chairs, wreaths, a framed portrait of Chief on an easel"}
+  ]
+}

@@ -1,0 +1,5 @@
+# Epic Cinema Pro — Python 3.10+
+# FFmpeg must be installed separately (https://ffmpeg.org) or via the optional imageio-ffmpeg below.
+Pillow>=10.0
+# imageio-ffmpeg>=0.5   # optional: bundled ffmpeg binary if FFmpeg isn't installed system-wide
+# pytest>=8.0           # optional: run the test suite

@@ -1,0 +1,26 @@
+{
+  "title": "Dead Reckoning",
+  "format": "hollywood",
+  "genre": "Thriller",
+  "logline": "A disgraced coast-guard navigator must guide a stranded tanker through a storm by memory alone — while the crew who sabotaged its GPS are still aboard.",
+  "writer": "Petros AI-Tech Agency",
+  "draft_date": "November 2026",
+  "scenes": [
+    {
+      "number": 1, "int_ext": "INT", "location": "Tanker Meridian - Bridge", "time": "NIGHT",
+      "elements": [
+        {"type": "action", "text": "Rain hammers the windows. Every screen is dead black. Emergency lights pulse red."},
+        {"type": "action", "text": "LENA HARGROVE (40s), soaked, wiry, a coast-guard jacket two sizes too big, grips the helm. CAPTAIN OSEI (60s) braces against the console beside her."},
+        {"type": "dialogue", "character": "Osei", "text": "We're blind. No GPS, no radar. Nothing."},
+        {"type": "dialogue", "character": "Lena", "parenthetical": "eyes closed", "text": "We were at forty-one north when it died. Twelve knots. Heading two-seven-zero."},
+        {"type": "action", "text": "She opens her eyes. Checks her wristwatch."},
+        {"type": "dialogue", "character": "Lena", "text": "Nineteen minutes ago. Which puts the reef about..."},
+        {"type": "action", "text": "She spins the wheel hard. The whole bridge tilts."},
+        {"type": "dialogue", "character": "Lena", "text": "...there."},
+        {"type": "action", "text": "Lightning. For one white instant, through the rain: black rock, close enough to touch, sliding past the starboard rail."},
+        {"type": "action", "text": "Osei stares at her. Behind them, unseen, the FIRST MATE slips a cut cable into his pocket."},
+        {"type": "transition", "text": "CUT TO BLACK."}
+      ]
+    }
+  ]
+}

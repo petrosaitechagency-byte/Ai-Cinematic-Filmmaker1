@@ -1,36 +1,110 @@
-# Epic Cinema — Autonomous Grok Bot Cinema Production Skill
+# 🎬 Epic Cinema Pro
 
-An end-to-end **Agent Skill** (`SKILL.md` + references + standalone Python production scripts) designed for **Grok Bot** (and any autonomous AI agent) to plan, storyboard, generate continuity-locked assets, render sequential videos with Grok's inbuilt video generator, and stitch finished short dramas or multi-hour feature films.
+### The AI Film Studio Skill — by **Petros AI-Tech Agency**
 
-## What's Inside
+*A complete veteran film crew inside your AI agent: director, screenwriter, director of photography,
+production designer, costume and props master, continuity supervisor and editor. Fluent in
+**Nollywood, Hollywood and Bollywood**, and in **advertising**. It works with **any image tool, any
+video tool and any AI agent**.*
 
-| File | Purpose |
-| :--- | :--- |
-| [`SKILL.md`](SKILL.md) | Master Grok Bot skill specification (Step 0 intake → Rolling Series Memory → DramaBox scripting → Hard Approval Gate → 1K ChatGPT Image 2.5 via Kie.ai / Google Flow → Sequential Grok Video → FFmpeg Stitching) |
-| [`references/cinema_rules.md`](references/cinema_rules.md) | DramaBox 4-phase arcs, Visible-Speaker Lip-Sync Lock, Fourth-Wall Eyeline Lock, and Vocal Mood / Prosody / Social-Status Lock |
-| [`references/schemas.md`](references/schemas.md) | Exact JSON schemas for `series_memory.json`, `bible.json`, and `beats.json` (`2×2` four-panel `10s` beats) |
-| [`references/prompt_templates.md`](references/prompt_templates.md) | Copy-paste templates for Stage A base sheets, Stage B outfit sheets, Stage C `2×2` grids (`1K` ChatGPT Image 2.5 / Google Flow), and Stage D Grok Video prompts |
-| [`scripts/generate_assets_kie.py`](scripts/generate_assets_kie.py) | Standalone Python script for `1K` ChatGPT Image 2.5 (`gpt-image-2-5-sunburst`) via Kie.ai API with automatic checkpoint resume |
-| [`scripts/compile_grok_prompts.py`](scripts/compile_grok_prompts.py) | Compiles `bible.json` + `beats.json` into sequential `@image1` Grok Video prompts (`output/grok_prompts.md` & `.json`) |
-| [`scripts/stitch_movie.py`](scripts/stitch_movie.py) | Zero-`ffprobe` FFmpeg stitcher (uniform aspect ratio, `24fps`, `48kHz stereo`, `-14 LUFS` loudnorm) |
+> © 2026 Petros AI-Tech Agency. All rights reserved. · Source-available under the [LICENSE](LICENSE).
 
-## Quick Start with Grok Bot
+---
 
-1. **Give [`SKILL.md`](SKILL.md)** (or point Grok Bot to this GitHub repo: `https://github.com/Airpyk-98/epic-cinema`) as its production skill.
-2. Pitch your story idea. Grok Bot will:
-   - Run **Step 0 Intake** (aspect ratio, runtime, single vs. episodic, Kie.ai API vs. Google Flow).
-   - Draft your **Story Bible** (`bible.json`) + **4-cut `2×2` 10s beats** (`beats.json`) in safe 6-beat chapters with rolling Series Memory.
-   - **Stop at the Hard Approval Gate** and show your estimated credit/asset count before generating anything.
-3. Reply **"Go ahead"** — then prepare `1K` ChatGPT Image 2.5 sheets & `2×2` grids via Kie.ai API (or Google Flow):
-   ```bash
-   export KIE_API_KEY="your_kie_key"
-   python scripts/generate_assets_kie.py --bible bible.json --beats beats.json --aspect-ratio 9:16
-   ```
-4. Compile sequential Grok Video prompts (or let Grok Bot invoke its inbuilt video generator beat-by-beat using each unsliced `2×2` grid as `@image1`):
-   ```bash
-   python scripts/compile_grok_prompts.py --bible bible.json --beats beats.json --aspect-ratio 9:16
-   ```
-5. Save clips sequentially as `output/clips/beat_001.mp4`, `beat_002.mp4`, … and stitch into your final film:
-   ```bash
-   python scripts/stitch_movie.py --clips-dir output/clips --output output/final_drama.mp4 --aspect-ratio 9:16 --resolution 720p
-   ```
+## What It Does
+
+| | |
+|---|---|
+| ✍️ **Writes scripts in the right industry format** | Nollywood (scene-numbered, multilingual: English, Pidgin, Yoruba, Igbo, Hausa with translations), Hollywood (industry-standard Fountain screenplay), Bollywood (Hinglish and Devanagari dialogue, song picturisation, interval), and **advert AV scripts** (:30/:15/:06, hooks, PAS/AIDA, CTA, mandatories) |
+| 📖 **Builds the story bible** | Cast with precise physical specs for people of any background (skin tone on the Monk scale with undertone, eyes, hair texture, build and weight, marks, voice), costumes per scene, hero props, locations, environments with locked lighting recipes, visual style and grade |
+| 🎨 **Creates every design sheet** | Character turnarounds, expression sheets, costume sheets, prop sheets, location scout sheets, environment and lighting plates, storyboard grids or per-shot keyframes, in each image tool's own prompt dialect |
+| 🎥 **Plans beats for your video tool** | Beat length and cuts come from the model you choose: Kling 4.0 → 15–30 s multi-shot, Veo 3.1 → 8 s, Runway → single shots, HeyGen → presenter segments… never a one-size 10 s |
+| 🗣️ **Locks performance** | Lip-sync (only the visible speaker talks), eyeline (no staring into the lens), vocal delivery (pitch, pace, status), continuity (faces, wardrobe, props, light) |
+| ✅ **Checks before you spend** | A validator catches wrong beat lengths, off-screen voices over faces, wrong costumes, time-of-day jumps and more |
+| 🎞️ **Finishes the film** | Hook montage, title, cast and "Produced by" cards, copyright card, −14 LUFS master, **Petros AI-Tech Agency watermark**, up to 2160p; scales to 2-hour features |
+
+## Works With
+
+**Video:** Kling 4.0 / 4.0 Flash / 3.0 · Seedance 2.5 / 2.0 · Google Veo 3.1 · Gemini Omni 1.2 Flash ·
+MiniMax H3 (Hailuo) · Wan 3.0 / 2.7 · Grok Imagine 1.5 · Runway Gen-4.5 · Luma Ray3.2 · HeyGen Video
+and Avatars · LTX-2 · any new tool via `--tool custom`.
+**Image:** Nano Banana Pro · Nano Banana 2 · GPT Image 2.6 / 2.5 · Midjourney V8 · Seedream 5.0 Pro ·
+FLUX 3 / 2 · Ideogram 4.5 · Grok Imagine 2 · Recraft · Stable Diffusion / ComfyUI.
+**Platforms:** Higgsfield · HeyGen · Google Flow · Gemini · Grok · ChatGPT · Kie.ai · fal.ai · Kling ·
+Dreamina/CapCut · Hailuo · Runway · Luma · Magnific · Krea · OpenArt · ComfyUI.
+**Agents:** Claude Code · Claude · ChatGPT / Codex · Gemini / Gemini CLI · Google Antigravity · Grok ·
+Cursor and others ([how to install](references/agent_platforms.md)).
+
+*Tool specs verified 28 Nov 2026 and stored in `tools/*.json`. The skill tells the agent to re-check
+anything that may have changed.*
+
+## The Pipeline
+
+```mermaid
+flowchart LR
+  A[Intake: industry, runtime,<br/>aspect, image and video tool] --> B[Pitch and logline]
+  B --> C[Script in industry format]
+  C --> D[Story bible]
+  D --> E[Beats sized to the video tool]
+  E --> F[Validate]
+  F --> G[Design sheets and prompts]
+  G --> H{Approval gate}
+  H -->|Go ahead| I[Generate images]
+  I --> J[Generate video beats]
+  J --> K[Stitch, brand, master]
+```
+
+## Quick Start
+
+**1. Give the skill to your agent** (see [agent platforms](references/agent_platforms.md)), e.g.
+Claude Code: copy this folder to `.claude/skills/epic-cinema-pro/`. Or point any agent at this repo
+and say *"Follow SKILL.md."*
+
+**2. Pitch your idea:** *"A 5-minute Nollywood family thriller, 9:16, Igbo and Pidgin, Nano Banana Pro
+for images, Kling 4.0 for video."* The crew handles the rest and stops at the approval gate before
+spending any credits.
+
+**3. Or drive it yourself:**
+
+```bash
+pip install -r requirements.txt                       # plus FFmpeg
+python scripts/list_tools.py                          # all tools and their limits
+python scripts/render_script.py --script examples/nollywood/script.json
+python scripts/plan_beats.py --tool kling-4.0 --scenes examples/nollywood/scenes.json --industry nollywood --out beats.json
+python scripts/validate_project.py --bible examples/nollywood/bible.json --beats examples/nollywood/beats.json
+python scripts/compile_prompts.py --bible examples/nollywood/bible.json --beats examples/nollywood/beats.json \
+       --video-tool kling-4.0 --image-tool nano-banana-pro
+python scripts/generate_images.py --bible bible.json --beats beats.json --image-tool nano-banana-pro \
+       --provider kie --resolution 4K          # or --provider fal / manual (any app)
+python scripts/stitch_movie.py --clips-dir output/clips --output output/final_film.mp4 \
+       --bible bible.json --beats beats.json --hook-seconds 30 --title-card --cast-card --produced-by-card
+```
+
+## Repository
+
+```
+SKILL.md                 the crew's brain: phases, laws, approval gate
+references/              industries, script formats, cinematography, character design,
+                         design sheets, continuity, tool prompting, 4K, agent platforms, schemas
+tools/                   video_tools.json · image_tools.json · platforms.json
+ecp/                     Python package (planning, prompts, validation, screenplay, media)
+scripts/                 CLI tools listed above + watermark.py
+examples/                nollywood (full bible/beats/script) · bollywood · hollywood · advert
+tests/                   113 tests: python -m pytest -q
+brand.json               owner, watermark, "Produced by", copyright line
+AGENTS.md · GEMINI.md    pointers for Codex, Antigravity and Gemini CLI
+```
+
+## Branding
+
+`brand.json` holds the studio identity used for the watermark, the "Produced by" card and the copyright
+card. Add a logo by setting `"watermark_image": "path/to/logo.png"`. Reference sheets are never
+watermarked (models would copy the text); only finished films and published stills are.
+
+---
+
+**Petros AI-Tech Agency** · petrosaitechagency@gmail.com · Instagram, TikTok and Facebook:
+**@Petrosaitechagency**
+
+© 2026 Petros AI-Tech Agency. All rights reserved. Third-party tool names are trademarks of their
+owners and are used only to describe compatibility.
