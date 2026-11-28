@@ -15,7 +15,7 @@ a sign-off duty (full job descriptions: [references/crew.md](references/crew.md)
 |---|---|
 | **Director** | Vision, tone, performance, blocking, the final call on every beat |
 | **Screenwriter** | Structure, scenes, dialogue in the right industry format and languages |
-| **Director of Photography** | Shot design, lenses, camera movement, lighting recipes, colour |
+| **Director of Photography** | Shot design, lenses, camera movement, lighting recipes, colour — drawing on a 424-technique library |
 | **Production Designer / Art Director** | Locations, sets, set dressing, palette, period accuracy |
 | **Costume & Props Master** | Wardrobe per scene, hair and make-up, hero props, their condition over time |
 | **Continuity Supervisor** | Wardrobe, props, light, time of day, screen direction and eyelines across every cut |
@@ -154,6 +154,14 @@ shots only, `narration`, `song`, `ambient`), speaker, line, language, delivery a
 and light with [references/cinematography.md](references/cinematography.md). Mark the most intense
 beats `hook_candidate: true`.
 
+**Cinematic techniques.** Give every cut 2–4 `techniques` (movement, lighting, lens, composition,
+effect) and every beat a `look` (colour, atmosphere, genre or viral look) from the 424-technique
+library in [references/cinematic_techniques.md](references/cinematic_techniques.md). Start from the
+industry picks (`python scripts/list_techniques.py --industry nollywood`) and search the rest
+(`--search rain`, `--category lighting`). The rules: **one camera movement per shot**; **no slow
+motion, speed ramps, reverse or time-lapse on a lip-synced line**; editing techniques (match cut, smash
+cut, J/L-cut) are applied in the edit. The compiler turns techniques into prompt language for every tool.
+
 Draft long films **one scene or ~6 beats per reply**, appending with `--append`.
 
 Then run the continuity and safety check, and fix every error:
@@ -256,6 +264,7 @@ watermark reference sheets that feed models, because the models will copy the te
 | [references/script_formats/bollywood.md](references/script_formats/bollywood.md) | Hindi film script format, songs, interval |
 | [references/script_formats/advertisement.md](references/script_formats/advertisement.md) | AV scripts, hooks, frameworks, platform specs |
 | [references/cinematography.md](references/cinematography.md) | Shot grammar, lenses, movement, mood-to-lighting recipes, lighting deep skin, grades |
+| [references/cinematic_techniques.md](references/cinematic_techniques.md) | 424 techniques in 13 categories with definitions and prompt phrases, plus industry picks |
 | [references/character_design.md](references/character_design.md) | Describing any person precisely and respectfully |
 | [references/asset_sheets.md](references/asset_sheets.md) | Character, costume, prop, location, environment, storyboard sheet templates |
 | [references/continuity.md](references/continuity.md) | The continuity system and logs |
@@ -263,10 +272,10 @@ watermark reference sheets that feed models, because the models will copy the te
 | [references/quality_4k.md](references/quality_4k.md) | Getting crystal-clear 4K stills and video |
 | [references/agent_platforms.md](references/agent_platforms.md) | Running this skill in Claude, ChatGPT, Gemini, Antigravity, Grok, Cursor and others |
 | [references/schemas.md](references/schemas.md) | `script.json`, `bible.json`, `beats.json`, `series_memory.json` |
-| `tools/*.json` | Live registries of video models, image models and platforms |
+| `tools/*.json` | Live registries of video models, image models, platforms and techniques |
 
 ---
 
-*Epic Cinema Pro v2.0 · Created by **Petros AI-Tech Agency** · petrosaitechagency@gmail.com ·
+*Epic Cinema Pro v2.1 · Created by **Petros AI-Tech Agency** · petrosaitechagency@gmail.com ·
 Instagram, TikTok and Facebook: @Petrosaitechagency. © 2026 Petros AI-Tech Agency. All rights reserved.
 Licensed under the terms in [LICENSE](LICENSE). Keep this attribution in all copies.*

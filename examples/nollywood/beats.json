@@ -48,7 +48,12 @@
           "speech_text": "",
           "language": "",
           "delivery": "",
-          "sfx": "door latch clicks, generator hum outside"
+          "sfx": "door latch clicks, generator hum outside",
+          "techniques": [
+            "dolly-in",
+            "practical-lighting",
+            "35mm-moderate-wide"
+          ]
         },
         {
           "panel": 2,
@@ -69,7 +74,12 @@
           "speech_text": "Daddy never signed his name like this.",
           "language": "English",
           "delivery": "low trembling whisper, slow halting cadence",
-          "sfx": "paper sliding on leather"
+          "sfx": "paper sliding on leather",
+          "techniques": [
+            "insert-shot",
+            "overhead-top-down",
+            "macro"
+          ]
         },
         {
           "panel": 3,
@@ -90,7 +100,12 @@
           "speech_text": "",
           "language": "",
           "delivery": "",
-          "sfx": "clock ticking"
+          "sfx": "clock ticking",
+          "techniques": [
+            "rembrandt-lighting",
+            "85mm-portrait",
+            "shallow-focus"
+          ]
         },
         {
           "panel": 4,
@@ -111,8 +126,17 @@
           "speech_text": "",
           "language": "",
           "delivery": "",
-          "sfx": "watch ticking grows louder"
+          "sfx": "watch ticking grows louder",
+          "techniques": [
+            "rack-focus",
+            "macro"
+          ]
         }
+      ],
+      "look": [
+        "low-key-lighting",
+        "atmospheric-haze",
+        "warm-amber"
       ]
     },
     {
@@ -161,7 +185,11 @@
           "speech_text": "Ada... Oga Emeka talk say nobody suppose enter here.",
           "language": "Nigerian Pidgin and English",
           "delivery": "quiet hesitant respectful voice, apologetic, eyes lowering",
-          "sfx": "tray glasses clink softly"
+          "sfx": "tray glasses clink softly",
+          "techniques": [
+            "frame-within-frame",
+            "motivated-lighting"
+          ]
         },
         {
           "panel": 2,
@@ -182,7 +210,11 @@
           "speech_text": "Nne, biko. You were here that night. Tell me.",
           "language": "Igbo and English",
           "delivery": "low steady voice, deliberate, close to breaking",
-          "sfx": "room tone"
+          "sfx": "room tone",
+          "techniques": [
+            "push-in",
+            "split-lighting"
+          ]
         },
         {
           "panel": 3,
@@ -203,7 +235,11 @@
           "speech_text": "",
           "language": "",
           "delivery": "",
-          "sfx": "distant footsteps on marble"
+          "sfx": "distant footsteps on marble",
+          "techniques": [
+            "reaction-shot",
+            "85mm-portrait"
+          ]
         },
         {
           "panel": 4,
@@ -224,8 +260,17 @@
           "speech_text": "Ọmọ mi... the real will is not in this house.",
           "language": "Yoruba and English",
           "delivery": "sub-vocal raspy whisper, hushed and urgent, deferential",
-          "sfx": "footsteps stop"
+          "sfx": "footsteps stop",
+          "techniques": [
+            "over-the-shoulder-coverage",
+            "dirty-frame"
+          ]
         }
+      ],
+      "look": [
+        "low-key-lighting",
+        "atmospheric-haze",
+        "warm-amber"
       ]
     },
     {
@@ -274,7 +319,12 @@
           "speech_text": "",
           "language": "",
           "delivery": "",
-          "sfx": "murmuring mourners hush, ceiling fans"
+          "sfx": "murmuring mourners hush, ceiling fans",
+          "techniques": [
+            "master-shot",
+            "low-angle",
+            "symmetry"
+          ]
         },
         {
           "panel": 2,
@@ -295,7 +345,11 @@
           "speech_text": "My sister. Come, greet your elders properly.",
           "language": "English",
           "delivery": "slow measured baritone, condescending, icy smile",
-          "sfx": "room tone"
+          "sfx": "room tone",
+          "techniques": [
+            "three-quarter-angle",
+            "rim-light"
+          ]
         },
         {
           "panel": 3,
@@ -316,7 +370,11 @@
           "speech_text": "",
           "language": "",
           "delivery": "",
-          "sfx": "a fan creaks"
+          "sfx": "a fan creaks",
+          "techniques": [
+            "reaction-shot",
+            "negative-space"
+          ]
         },
         {
           "panel": 4,
@@ -337,8 +395,17 @@
           "speech_text": "Our father's elders should see this first.",
           "language": "English",
           "delivery": "quiet, cold, perfectly steady, carrying across the room",
-          "sfx": "a gasp from the mourners"
+          "sfx": "a gasp from the mourners",
+          "techniques": [
+            "over-the-shoulder-coverage",
+            "push-in"
+          ]
         }
+      ],
+      "look": [
+        "golden-hour",
+        "warm-amber",
+        "dust-motes"
       ]
     },
     {
@@ -390,7 +457,11 @@
           "speech_text": "",
           "language": "",
           "delivery": "",
-          "sfx": "silence falls"
+          "sfx": "silence falls",
+          "techniques": [
+            "reaction-shot",
+            "static-locked-off"
+          ]
         },
         {
           "panel": 2,
@@ -411,7 +482,11 @@
           "speech_text": "Be careful, Ada. Papa's house has many doors.",
           "language": "English",
           "delivery": "low velvet threat, slow, smiling",
-          "sfx": "mourners whisper"
+          "sfx": "mourners whisper",
+          "techniques": [
+            "handheld",
+            "short-siding"
+          ]
         },
         {
           "panel": 3,
@@ -432,7 +507,11 @@
           "speech_text": "",
           "language": "",
           "delivery": "",
-          "sfx": "glass shattering, gasps"
+          "sfx": "glass shattering, gasps",
+          "techniques": [
+            "layered-depth",
+            "smash-cut"
+          ]
         },
         {
           "panel": 4,
@@ -453,8 +532,17 @@
           "speech_text": "Oga... it was him.",
           "language": "English",
           "delivery": "breathless shaky whisper",
-          "sfx": "a single low drum hit"
+          "sfx": "a single low drum hit",
+          "techniques": [
+            "push-in",
+            "insert-shot"
+          ]
         }
+      ],
+      "look": [
+        "golden-hour",
+        "warm-amber",
+        "dust-motes"
       ]
     }
   ]

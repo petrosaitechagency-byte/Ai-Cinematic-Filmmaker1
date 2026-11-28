@@ -7,6 +7,7 @@ from __future__ import annotations
 
 from typing import Any
 
+from . import techniques as tech
 from .beats import valid_durations
 from .prompts import by_id, outfits_of
 
@@ -86,6 +87,9 @@ def validate(bible: dict[str, Any], beats: list[dict[str, Any]], spec: dict[str,
         if tod:
             scene_tod.setdefault(sid, tod)
 
+        _, unknown_look = tech.resolve(b.get("look"))
+        for u in unknown_look:
+            errors.append(f"{bid}: unknown look technique '{u}' (see scripts/list_techniques.py)")
         dur = float(b.get("duration") or 0)
         if cuts and abs(float(cuts[-1].get("end", dur)) - dur) > 0.15:
             errors.append(f"{bid}: last cut ends at {cuts[-1].get('end')}s but beat is {dur}s")
@@ -106,6 +110,16 @@ def validate(bible: dict[str, Any], beats: list[dict[str, Any]], spec: dict[str,
                 if any(w in act for w in FACE_WORDS) and not FACE_FREE.search(act):
                     errors.append(f"{tag}: off-screen voice over a visible face — the model will lip-sync it onto "
                                   "the wrong person. Use a face-free insert or make it on_camera.")
+            found, unknown = tech.resolve(c.get("techniques"))
+            for u in unknown:
+                errors.append(f"{tag}: unknown technique '{u}' (see scripts/list_techniques.py)")
+            moves = [t["name"] for t in found if t.get("camera_move")]
+            if len(moves) > 1:
+                warnings.append(f"{tag}: {len(moves)} camera movements ({', '.join(moves)}) — keep one per shot")
+            timefx = [t["name"] for t in found if t.get("no_dialogue")]
+            if timefx and mode in ("on_camera", "song") and line:
+                warnings.append(f"{tag}: {', '.join(timefx)} on a lip-synced line will break the sync — "
+                                "move the line to a real-time shot")
             seconds = float(c.get("end", 0)) - float(c.get("start", 0))
             words = len(line.split())
             if words and seconds > 0 and words / seconds > 3.2:

@@ -8,6 +8,9 @@ stock footage.
 
 ---
 
+> The full 424-technique vocabulary (movement, framing, angles, lighting, composition, lenses, colour,
+> time, effects, editing, atmosphere, genre and viral looks) is in [cinematic_techniques.md](cinematic_techniques.md).
+
 ## 1. Shot Sizes (use these words in `shot_size`)
 
 | Size | Frames | Use |

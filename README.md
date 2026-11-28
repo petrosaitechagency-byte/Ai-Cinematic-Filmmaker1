@@ -19,6 +19,7 @@ video tool and any AI agent**.*
 | 📖 **Builds the story bible** | Cast with precise physical specs for people of any background (skin tone on the Monk scale with undertone, eyes, hair texture, build and weight, marks, voice), costumes per scene, hero props, locations, environments with locked lighting recipes, visual style and grade |
 | 🎨 **Creates every design sheet** | Character turnarounds, expression sheets, costume sheets, prop sheets, location scout sheets, environment and lighting plates, storyboard grids or per-shot keyframes, in each image tool's own prompt dialect |
 | 🎥 **Plans beats for your video tool** | Beat length and cuts come from the model you choose: Kling 4.0 → 15–30 s multi-shot, Veo 3.1 → 8 s, Runway → single shots, HeyGen → presenter segments… never a one-size 10 s |
+| 🎬 **424 cinematic techniques** | Every camera move, shot size, angle, lighting setup, composition, lens, colour grade, time effect, optical effect, edit, atmosphere, genre look and viral look, each with a definition and an AI prompt phrase, applied shot by shot ([library](references/cinematic_techniques.md)) |
 | 🗣️ **Locks performance** | Lip-sync (only the visible speaker talks), eyeline (no staring into the lens), vocal delivery (pitch, pace, status), continuity (faces, wardrobe, props, light) |
 | ✅ **Checks before you spend** | A validator catches wrong beat lengths, off-screen voices over faces, wrong costumes, time-of-day jumps and more |
 | 🎞️ **Finishes the film** | Hook montage, title, cast and "Produced by" cards, copyright card, −14 LUFS master, **Petros AI-Tech Agency watermark**, up to 2160p; scales to 2-hour features |
@@ -69,6 +70,7 @@ spending any credits.
 ```bash
 pip install -r requirements.txt                       # plus FFmpeg
 python scripts/list_tools.py                          # all tools and their limits
+python scripts/list_techniques.py --industry nollywood # cinematic techniques by industry
 python scripts/render_script.py --script examples/nollywood/script.json
 python scripts/plan_beats.py --tool kling-4.0 --scenes examples/nollywood/scenes.json --industry nollywood --out beats.json
 python scripts/validate_project.py --bible examples/nollywood/bible.json --beats examples/nollywood/beats.json
@@ -84,13 +86,13 @@ python scripts/stitch_movie.py --clips-dir output/clips --output output/final_fi
 
 ```
 SKILL.md                 the crew's brain: phases, laws, approval gate
-references/              industries, script formats, cinematography, character design,
+references/              industries, script formats, cinematography, 424 cinematic techniques, character design,
                          design sheets, continuity, tool prompting, 4K, agent platforms, schemas
-tools/                   video_tools.json · image_tools.json · platforms.json
+tools/                   video_tools.json · image_tools.json · platforms.json · techniques.json (424)
 ecp/                     Python package (planning, prompts, validation, screenplay, media)
 scripts/                 CLI tools listed above + watermark.py
 examples/                nollywood (full bible/beats/script) · bollywood · hollywood · advert
-tests/                   113 tests: python -m pytest -q
+tests/                   117 tests: python -m pytest -q
 brand.json               owner, watermark, "Produced by", copyright line
 AGENTS.md · GEMINI.md    pointers for Codex, Antigravity and Gemini CLI
 ```
@@ -105,6 +107,9 @@ watermarked (models would copy the text); only finished films and published stil
 
 **Petros AI-Tech Agency** · petrosaitechagency@gmail.com · Instagram, TikTok and Facebook:
 **@Petrosaitechagency**
+
+Technique categories and names follow the public [Méliès Cinematic Techniques](https://melies.co/cinematic-techniques)
+library; all definitions and prompt phrases are original.
 
 © 2026 Petros AI-Tech Agency. All rights reserved. Third-party tool names are trademarks of their
 owners and are used only to describe compatibility.

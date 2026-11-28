@@ -224,3 +224,49 @@ def test_stitch_end_to_end(tmp_path):
     Image.new("RGB", (800, 450), (40, 40, 40)).save(img)
     stamped = stamp_image(img, tmp_path / "branded.png", registry.brand())
     assert Image.open(stamped).getpixel((760, 430)) != (40, 40, 40, 255)  # watermark bottom-right
+
+
+# ---------------------------------------------------------------- cinematic techniques (v2.1)
+from ecp import techniques as T  # noqa: E402
+
+
+def test_technique_library_complete():
+    cats = {c["id"]: c["count"] for c in T.categories()}
+    assert sum(cats.values()) == 424 == len(T.all_techniques())
+    assert cats["camera-movement"] == 86 and cats["effects"] == 57 and cats["viral-looks"] == 44
+    ids = [t["id"] for t in T.all_techniques()]
+    assert len(ids) == len(set(ids))
+    for t in T.all_techniques():
+        assert t["what"] and t["prompt"] and t["scope"] in ("shot", "look", "edit")
+    for groups in T.INDUSTRY_PICKS.values():
+        for picks in groups.values():
+            assert all(T.get(i) for i in picks)
+
+
+def test_technique_lookup_and_reference_doc():
+    assert T.get("Rembrandt Lighting")["id"] == "rembrandt-lighting"
+    assert T.get("dolly zoom")["category"] == "camera-movement"
+    assert any(t["id"] == "rain" for t in T.search("rain", "atmosphere"))
+    doc = (ROOT / "references" / "cinematic_techniques.md").read_text(encoding="utf-8")
+    assert doc == T.to_markdown()  # regenerate with: python scripts/list_techniques.py --markdown
+
+
+def test_techniques_reach_prompts():
+    out = video_prompt(BEATS[3], BIBLE, registry.video_tool("kling-4.0"), "16:9")
+    assert "handheld camera with natural organic shake" in out["prompt"]
+    assert "warm golden-hour sunlight" in out["prompt"]          # beat look
+    assert any("Smash Cut" in n for n in out["post_notes"])      # editing -> edit notes
+    jobs = asset_manifest(BIBLE, copy.deepcopy(BEATS), registry.image_tool("nano-banana-pro"),
+                          registry.video_tool("kling-4.0"), "16:9")
+    assert any("Rembrandt lighting" in j["prompt"] for j in jobs if j["kind"] == "keyframe")
+
+
+def test_validator_technique_rules():
+    beats = copy.deepcopy(BEATS)
+    beats[0]["cuts"][0]["techniques"] = ["dolly-in", "whip-pan", "not-a-real-technique"]
+    beats[1]["cuts"][0]["techniques"] = ["slow-motion"]          # shot has a lip-synced line
+    beats[2]["look"] = ["neo-noir", "bogus-look"]
+    res = validate(BIBLE, beats, registry.video_tool("kling-4.0"))
+    errs, warns = " ".join(res["errors"]), " ".join(res["warnings"])
+    assert "not-a-real-technique" in errs and "bogus-look" in errs
+    assert "2 camera movements" in warns and "break the sync" in warns

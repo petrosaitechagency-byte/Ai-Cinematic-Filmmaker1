@@ -1,0 +1,3620 @@
+{
+ "_about": "Epic Cinema Pro cinematic technique library: 424 techniques in 13 categories. The category structure and technique names follow the public Méliès Cinematic Techniques library (https://melies.co/cinematic-techniques); every definition and prompt phrase here was written independently by Petros AI-Tech Agency. Copyright (c) 2026 Petros AI-Tech Agency.",
+ "categories": [
+  {
+   "id": "camera-movement",
+   "name": "Camera Movement",
+   "scope": "shot",
+   "count": 86
+  },
+  {
+   "id": "framing",
+   "name": "Framing and Shot Size",
+   "scope": "shot",
+   "count": 25
+  },
+  {
+   "id": "camera-angles",
+   "name": "Camera Angles",
+   "scope": "shot",
+   "count": 19
+  },
+  {
+   "id": "lighting",
+   "name": "Lighting",
+   "scope": "shot",
+   "count": 41
+  },
+  {
+   "id": "composition",
+   "name": "Composition",
+   "scope": "shot",
+   "count": 32
+  },
+  {
+   "id": "lenses",
+   "name": "Lenses and Optics",
+   "scope": "shot",
+   "count": 17
+  },
+  {
+   "id": "color",
+   "name": "Color and Film Look",
+   "scope": "look",
+   "count": 19
+  },
+  {
+   "id": "time-and-motion",
+   "name": "Time and Motion",
+   "scope": "shot",
+   "count": 21
+  },
+  {
+   "id": "effects",
+   "name": "In-Camera and Optical Effects",
+   "scope": "shot",
+   "count": 57
+  },
+  {
+   "id": "editing",
+   "name": "Editing and Transitions",
+   "scope": "edit",
+   "count": 23
+  },
+  {
+   "id": "atmosphere",
+   "name": "Atmosphere and Weather",
+   "scope": "look",
+   "count": 13
+  },
+  {
+   "id": "genre-looks",
+   "name": "Genre Looks",
+   "scope": "look",
+   "count": 27
+  },
+  {
+   "id": "viral-looks",
+   "name": "Viral Looks",
+   "scope": "look",
+   "count": 44
+  }
+ ],
+ "techniques": [
+  {
+   "id": "slow-zoom-in",
+   "name": "Slow Zoom In",
+   "category": "camera-movement",
+   "scope": "shot",
+   "what": "Gradual optical zoom toward the subject; the camera stays put, so perspective doesn't change.",
+   "prompt": "slow steady optical zoom in from a fixed camera position, no camera travel",
+   "camera_move": true
+  },
+  {
+   "id": "slow-zoom-out",
+   "name": "Slow Zoom Out",
+   "category": "camera-movement",
+   "scope": "shot",
+   "what": "Gradual optical zoom away, revealing context around the subject.",
+   "prompt": "slow optical zoom out from a fixed position, gradually revealing the surroundings",
+   "camera_move": true
+  },
+  {
+   "id": "crash-zoom-in",
+   "name": "Crash Zoom In",
+   "category": "camera-movement",
+   "scope": "shot",
+   "what": "Violent, near-instant zoom onto a detail or face for shock or comedy.",
+   "prompt": "sudden crash zoom in, snapping from wide to a tight close-up in a fraction of a second",
+   "no_dialogue": true,
+   "camera_move": true
+  },
+  {
+   "id": "crash-zoom-out",
+   "name": "Crash Zoom Out",
+   "category": "camera-movement",
+   "scope": "shot",
+   "what": "Near-instant zoom out that exposes a surprising situation.",
+   "prompt": "sudden crash zoom out, snapping from a close-up to a wide reveal",
+   "no_dialogue": true,
+   "camera_move": true
+  },
+  {
+   "id": "dolly-in",
+   "name": "Dolly In",
+   "category": "camera-movement",
+   "scope": "shot",
+   "what": "Camera physically travels toward the subject on track; foreground and background shift with parallax.",
+   "prompt": "camera physically dollies forward on a track toward the subject, fixed lens, visible foreground parallax, no zoom",
+   "camera_move": true
+  },
+  {
+   "id": "dolly-out",
+   "name": "Dolly Out",
+   "category": "camera-movement",
+   "scope": "shot",
+   "what": "Camera physically travels backward away from the subject, isolating it in growing space.",
+   "prompt": "camera dollies smoothly backward on a track away from the subject, fixed lens, parallax, the space around them growing",
+   "camera_move": true
+  },
+  {
+   "id": "dolly-left",
+   "name": "Dolly Left",
+   "category": "camera-movement",
+   "scope": "shot",
+   "what": "Camera slides sideways to the left on track, parallel to the action.",
+   "prompt": "smooth lateral dolly to the left, parallel to the subject, steady height",
+   "camera_move": true
+  },
+  {
+   "id": "dolly-right",
+   "name": "Dolly Right",
+   "category": "camera-movement",
+   "scope": "shot",
+   "what": "Camera slides sideways to the right on track, parallel to the action.",
+   "prompt": "smooth lateral dolly to the right, parallel to the subject, steady height",
+   "camera_move": true
+  },
+  {
+   "id": "pan-left",
+   "name": "Pan Left",
+   "category": "camera-movement",
+   "scope": "shot",
+   "what": "Camera swivels horizontally to the left on a fixed head.",
+   "prompt": "camera pans left on a fixed tripod head, smooth and steady",
+   "camera_move": true
+  },
+  {
+   "id": "pan-right",
+   "name": "Pan Right",
+   "category": "camera-movement",
+   "scope": "shot",
+   "what": "Camera swivels horizontally to the right on a fixed head.",
+   "prompt": "camera pans right on a fixed tripod head, smooth and steady",
+   "camera_move": true
+  },
+  {
+   "id": "tilt-up",
+   "name": "Tilt Up",
+   "category": "camera-movement",
+   "scope": "shot",
+   "what": "Camera pivots upward on a fixed head, revealing height or power.",
+   "prompt": "camera tilts up from a fixed position, revealing height",
+   "camera_move": true
+  },
+  {
+   "id": "tilt-down",
+   "name": "Tilt Down",
+   "category": "camera-movement",
+   "scope": "shot",
+   "what": "Camera pivots downward on a fixed head, revealing what lies below.",
+   "prompt": "camera tilts down from a fixed position, revealing the ground or a detail below",
+   "camera_move": true
+  },
+  {
+   "id": "whip-pan",
+   "name": "Whip Pan",
+   "category": "camera-movement",
+   "scope": "shot",
+   "what": "Very fast pan that blurs the frame between two points; energetic link or transition.",
+   "prompt": "fast whip pan with heavy motion blur snapping to the next subject",
+   "no_dialogue": true,
+   "camera_move": true
+  },
+  {
+   "id": "whip-tilt",
+   "name": "Whip Tilt",
+   "category": "camera-movement",
+   "scope": "shot",
+   "what": "Very fast vertical tilt with motion blur, linking top and bottom of a scene.",
+   "prompt": "fast whip tilt with motion blur snapping up or down to the next subject",
+   "no_dialogue": true,
+   "camera_move": true
+  },
+  {
+   "id": "pedestal-up",
+   "name": "Pedestal Up",
+   "category": "camera-movement",
+   "scope": "shot",
+   "what": "The whole camera rises vertically without tilting, like an elevator.",
+   "prompt": "camera rises straight up on a pedestal, keeping a level horizon, no tilt",
+   "camera_move": true
+  },
+  {
+   "id": "pedestal-down",
+   "name": "Pedestal Down",
+   "category": "camera-movement",
+   "scope": "shot",
+   "what": "The whole camera lowers vertically without tilting.",
+   "prompt": "camera lowers straight down on a pedestal, level horizon, no tilt",
+   "camera_move": true
+  },
+  {
+   "id": "crane-up",
+   "name": "Crane Up",
+   "category": "camera-movement",
+   "scope": "shot",
+   "what": "Camera rises on a crane arm, often revealing scale or ending a scene.",
+   "prompt": "sweeping crane up, the camera rising high above the subject to reveal the wider scene",
+   "camera_move": true
+  },
+  {
+   "id": "crane-down",
+   "name": "Crane Down",
+   "category": "camera-movement",
+   "scope": "shot",
+   "what": "Camera descends on a crane from height into the action.",
+   "prompt": "sweeping crane down from high above, descending into the action at eye level",
+   "camera_move": true
+  },
+  {
+   "id": "crane-over",
+   "name": "Crane Over",
+   "category": "camera-movement",
+   "scope": "shot",
+   "what": "Camera arcs up and over an obstacle or crowd to reveal what's beyond.",
+   "prompt": "crane move rising up and over the foreground obstacle to reveal the scene beyond",
+   "camera_move": true
+  },
+  {
+   "id": "jib-shot",
+   "name": "Jib Shot",
+   "category": "camera-movement",
+   "scope": "shot",
+   "what": "Short crane-arm move combining rise or fall with a gentle arc.",
+   "prompt": "smooth jib arm move, gently rising and arcing around the subject",
+   "camera_move": true
+  },
+  {
+   "id": "360-degree-orbit",
+   "name": "360-Degree Orbit",
+   "category": "camera-movement",
+   "scope": "shot",
+   "what": "Camera circles completely around the subject.",
+   "prompt": "full 360-degree orbit around the subject at constant distance and height",
+   "camera_move": true
+  },
+  {
+   "id": "arc-left",
+   "name": "Arc Left",
+   "category": "camera-movement",
+   "scope": "shot",
+   "what": "Camera travels on a curved path to the left around the subject.",
+   "prompt": "camera arcs left around the subject on a curved path, keeping them centered",
+   "camera_move": true
+  },
+  {
+   "id": "arc-right",
+   "name": "Arc Right",
+   "category": "camera-movement",
+   "scope": "shot",
+   "what": "Camera travels on a curved path to the right around the subject.",
+   "prompt": "camera arcs right around the subject on a curved path, keeping them centered",
+   "camera_move": true
+  },
+  {
+   "id": "tracking-shot",
+   "name": "Tracking Shot",
+   "category": "camera-movement",
+   "scope": "shot",
+   "what": "Camera moves alongside a moving subject, keeping pace.",
+   "prompt": "tracking shot moving alongside the subject at walking pace, keeping them in frame",
+   "camera_move": true
+  },
+  {
+   "id": "follow-shot",
+   "name": "Follow Shot",
+   "category": "camera-movement",
+   "scope": "shot",
+   "what": "Camera follows behind the subject as they move through space.",
+   "prompt": "camera follows close behind the subject as they move forward",
+   "camera_move": true
+  },
+  {
+   "id": "steadicam",
+   "name": "Steadicam",
+   "category": "camera-movement",
+   "scope": "shot",
+   "what": "Smooth floating handheld movement through complex spaces.",
+   "prompt": "smooth floating Steadicam move gliding through the space with the subject",
+   "camera_move": true
+  },
+  {
+   "id": "handheld",
+   "name": "Handheld",
+   "category": "camera-movement",
+   "scope": "shot",
+   "what": "Operator-held camera with natural shake; immediacy and tension.",
+   "prompt": "handheld camera with natural organic shake, documentary immediacy",
+   "camera_move": true
+  },
+  {
+   "id": "gimbal-shot",
+   "name": "Gimbal Shot",
+   "category": "camera-movement",
+   "scope": "shot",
+   "what": "Stabilized handheld movement, smoother than handheld, more agile than dolly.",
+   "prompt": "stabilized gimbal move, smooth and agile, following the action closely",
+   "camera_move": true
+  },
+  {
+   "id": "fpv-drone",
+   "name": "FPV Drone",
+   "category": "camera-movement",
+   "scope": "shot",
+   "what": "First-person drone diving and weaving at speed through spaces.",
+   "prompt": "FPV drone shot diving and weaving at high speed through the environment",
+   "no_dialogue": true,
+   "camera_move": true
+  },
+  {
+   "id": "aerial-pullback",
+   "name": "Aerial Pullback",
+   "category": "camera-movement",
+   "scope": "shot",
+   "what": "Drone pulls back and up from a subject to reveal the landscape.",
+   "prompt": "aerial drone pulling back and rising away from the subject to reveal the vast landscape",
+   "camera_move": true
+  },
+  {
+   "id": "aerial-push-in",
+   "name": "Aerial Push In",
+   "category": "camera-movement",
+   "scope": "shot",
+   "what": "Drone pushes forward from height toward a location or subject.",
+   "prompt": "aerial drone pushing forward and descending toward the subject",
+   "camera_move": true
+  },
+  {
+   "id": "push-in",
+   "name": "Push In",
+   "category": "camera-movement",
+   "scope": "shot",
+   "what": "Slow forward move to intensify attention or emotion.",
+   "prompt": "slow deliberate push in toward the subject's face, tension building",
+   "camera_move": true
+  },
+  {
+   "id": "pull-out",
+   "name": "Pull Out",
+   "category": "camera-movement",
+   "scope": "shot",
+   "what": "Slow backward move that reveals context or isolation.",
+   "prompt": "slow pull out away from the subject, revealing their isolation in the space",
+   "camera_move": true
+  },
+  {
+   "id": "static-locked-off",
+   "name": "Static Locked-Off",
+   "category": "camera-movement",
+   "scope": "shot",
+   "what": "Camera does not move at all; composition does the work.",
+   "prompt": "static locked-off camera on a tripod, no camera movement at all",
+   "camera_move": true
+  },
+  {
+   "id": "dolly-zoom",
+   "name": "Dolly Zoom",
+   "category": "camera-movement",
+   "scope": "shot",
+   "what": "Dolly and zoom in opposite directions: the subject stays the same size while the background warps (vertigo effect).",
+   "prompt": "dolly zoom vertigo effect: camera moves while zooming the opposite way, subject stays the same size while the background stretches",
+   "camera_move": true
+  },
+  {
+   "id": "dutch-roll",
+   "name": "Dutch Roll",
+   "category": "camera-movement",
+   "scope": "shot",
+   "what": "Camera rotates around the lens axis during the shot, tipping the horizon.",
+   "prompt": "camera slowly rolls around the lens axis, the horizon tipping into a Dutch tilt",
+   "camera_move": true
+  },
+  {
+   "id": "camera-roll",
+   "name": "Camera Roll",
+   "category": "camera-movement",
+   "scope": "shot",
+   "what": "Full or partial rotation of the frame around the lens axis.",
+   "prompt": "the frame rotates around the lens axis, a disorienting camera roll",
+   "camera_move": true
+  },
+  {
+   "id": "double-dolly",
+   "name": "Double Dolly",
+   "category": "camera-movement",
+   "scope": "shot",
+   "what": "Subject and camera both move on parallel paths; the subject seems to float.",
+   "prompt": "double dolly: the subject glides forward as if floating while the camera tracks backward in sync",
+   "camera_move": true
+  },
+  {
+   "id": "snorricam",
+   "name": "SnorriCam",
+   "category": "camera-movement",
+   "scope": "shot",
+   "what": "Camera rigged to the actor's body, facing them; the world moves while they stay fixed.",
+   "prompt": "body-mounted SnorriCam rig facing the character, their face locked in frame while the world lurches behind them",
+   "camera_move": true
+  },
+  {
+   "id": "locked-on",
+   "name": "Locked-On",
+   "category": "camera-movement",
+   "scope": "shot",
+   "what": "Camera stays rigidly fixed to a moving subject so the subject never moves in frame.",
+   "prompt": "camera locked onto the moving subject so they stay perfectly fixed in frame while the background moves",
+   "camera_move": true
+  },
+  {
+   "id": "walk-and-talk",
+   "name": "Walk and Talk",
+   "category": "camera-movement",
+   "scope": "shot",
+   "what": "Characters walk and converse while the camera leads or tracks them.",
+   "prompt": "walk-and-talk: camera leads the characters backward as they walk side by side talking",
+   "camera_move": true
+  },
+  {
+   "id": "hyperlapse",
+   "name": "Hyperlapse",
+   "category": "camera-movement",
+   "scope": "shot",
+   "what": "Moving time-lapse: the camera travels a long path in sped-up time.",
+   "prompt": "hyperlapse: camera travels through the city in sped-up time, smooth stabilized movement",
+   "no_dialogue": true,
+   "camera_move": true
+  },
+  {
+   "id": "slider-shot",
+   "name": "Slider Shot",
+   "category": "camera-movement",
+   "scope": "shot",
+   "what": "Short, smooth lateral move on a slider; subtle parallax for products and details.",
+   "prompt": "short smooth slider move sideways, subtle parallax across the detail",
+   "camera_move": true
+  },
+  {
+   "id": "lazy-susan",
+   "name": "Lazy Susan",
+   "category": "camera-movement",
+   "scope": "shot",
+   "what": "Subject rotates on a turntable while the camera stays still.",
+   "prompt": "the subject rotates slowly on a turntable while the camera stays fixed",
+   "camera_move": true
+  },
+  {
+   "id": "bolt-cam",
+   "name": "Bolt Cam",
+   "category": "camera-movement",
+   "scope": "shot",
+   "what": "High-speed robotic arm whips the camera through a precise fast path, often with slow motion.",
+   "prompt": "high-speed robotic arm whips the camera through a fast precise arc around the subject, ultra-crisp slow motion",
+   "no_dialogue": true,
+   "camera_move": true
+  },
+  {
+   "id": "aerial",
+   "name": "Aerial",
+   "category": "camera-movement",
+   "scope": "shot",
+   "what": "Any shot from a drone, helicopter or great height.",
+   "prompt": "high aerial view from a drone, sweeping over the landscape",
+   "camera_move": true
+  },
+  {
+   "id": "arc",
+   "name": "Arc",
+   "category": "camera-movement",
+   "scope": "shot",
+   "what": "Camera moves on a curved path around the subject.",
+   "prompt": "camera arcs around the subject on a smooth curved path",
+   "camera_move": true
+  },
+  {
+   "id": "choreo",
+   "name": "Choreo",
+   "category": "camera-movement",
+   "scope": "shot",
+   "what": "Camera moves in sync with performers like a dance partner, ending on a shared stop.",
+   "prompt": "camera choreographed with the performers, moving in rhythm with their steps and turns like a dance partner",
+   "camera_move": true
+  },
+  {
+   "id": "conveyor",
+   "name": "Conveyor",
+   "category": "camera-movement",
+   "scope": "shot",
+   "what": "Subjects pass in front of a stationary camera as if on a conveyor belt.",
+   "prompt": "subjects glide past the fixed camera one after another as if on a conveyor belt",
+   "camera_move": true
+  },
+  {
+   "id": "dolly",
+   "name": "Dolly",
+   "category": "camera-movement",
+   "scope": "shot",
+   "what": "Camera travels on wheels or track for smooth movement.",
+   "prompt": "smooth dolly move on a track",
+   "camera_move": true
+  },
+  {
+   "id": "falling",
+   "name": "Falling",
+   "category": "camera-movement",
+   "scope": "shot",
+   "what": "Camera falls or drops with or toward the subject.",
+   "prompt": "the camera falls freely downward, the world rushing past",
+   "no_dialogue": true,
+   "camera_move": true
+  },
+  {
+   "id": "fixed-cam",
+   "name": "Fixed Cam",
+   "category": "camera-movement",
+   "scope": "shot",
+   "what": "Camera fixed to an object or vehicle, moving with it.",
+   "prompt": "camera rigidly mounted to the moving object, moving with it",
+   "camera_move": true
+  },
+  {
+   "id": "omnidirectional",
+   "name": "Omnidirectional",
+   "category": "camera-movement",
+   "scope": "shot",
+   "what": "Camera moves freely in all directions through space, defying normal rigs.",
+   "prompt": "camera moves freely in every direction, floating through space without constraints",
+   "camera_move": true
+  },
+  {
+   "id": "pan",
+   "name": "Pan",
+   "category": "camera-movement",
+   "scope": "shot",
+   "what": "Horizontal swivel of the camera on a fixed point.",
+   "prompt": "smooth horizontal pan across the scene",
+   "camera_move": true
+  },
+  {
+   "id": "parallax",
+   "name": "Parallax",
+   "category": "camera-movement",
+   "scope": "shot",
+   "what": "Movement that separates foreground, midground and background layers.",
+   "prompt": "lateral camera move creating strong parallax between foreground, midground and background layers",
+   "camera_move": true
+  },
+  {
+   "id": "pass-through",
+   "name": "Pass Through",
+   "category": "camera-movement",
+   "scope": "shot",
+   "what": "Camera passes through a gap, window, crowd or object into a new space.",
+   "prompt": "camera passes smoothly through the gap into the next space",
+   "camera_move": true
+  },
+  {
+   "id": "tilt",
+   "name": "Tilt",
+   "category": "camera-movement",
+   "scope": "shot",
+   "what": "Vertical pivot of the camera on a fixed point.",
+   "prompt": "smooth vertical tilt of the camera",
+   "camera_move": true
+  },
+  {
+   "id": "trucking",
+   "name": "Trucking",
+   "category": "camera-movement",
+   "scope": "shot",
+   "what": "Camera moves sideways alongside the subject (truck left/right).",
+   "prompt": "camera trucks sideways alongside the subject",
+   "camera_move": true
+  },
+  {
+   "id": "wandering",
+   "name": "Wandering",
+   "category": "camera-movement",
+   "scope": "shot",
+   "what": "Drifting, searching camera movement with no fixed target; dreamlike or observational.",
+   "prompt": "the camera drifts and wanders slowly through the space as if searching",
+   "camera_move": true
+  },
+  {
+   "id": "zoom",
+   "name": "Zoom",
+   "category": "camera-movement",
+   "scope": "shot",
+   "what": "Change in focal length to enlarge or reduce the subject without moving the camera.",
+   "prompt": "optical zoom from a fixed camera position",
+   "camera_move": true
+  },
+  {
+   "id": "eyes-in",
+   "name": "Eyes In",
+   "category": "camera-movement",
+   "scope": "shot",
+   "what": "Fast push into a character's eye, as if entering their mind.",
+   "prompt": "rapid push into the character's eye, the iris filling the frame",
+   "no_dialogue": true,
+   "camera_move": true
+  },
+  {
+   "id": "mouth-in",
+   "name": "Mouth In",
+   "category": "camera-movement",
+   "scope": "shot",
+   "what": "Push into a character's open mouth as a transition into another space.",
+   "prompt": "the camera pushes into the character's open mouth, transitioning into darkness",
+   "no_dialogue": true,
+   "camera_move": true
+  },
+  {
+   "id": "eating-zoom",
+   "name": "Eating Zoom",
+   "category": "camera-movement",
+   "scope": "shot",
+   "what": "Quick zoom snapping in on the moment of a bite, ending with food filling the foreground.",
+   "prompt": "quick zoom snapping in on the moment of the bite, the food filling the foreground, camera fixed in place",
+   "camera_move": true
+  },
+  {
+   "id": "buckle-up",
+   "name": "Buckle Up",
+   "category": "camera-movement",
+   "scope": "shot",
+   "what": "Camera fixed inside a moving vehicle with the passengers; the outside streaks past.",
+   "prompt": "camera fixed inside the moving car cabin beside the passengers, interior sharp, the road streaking past the windows",
+   "camera_move": true
+  },
+  {
+   "id": "car-chasing",
+   "name": "Car Chasing",
+   "category": "camera-movement",
+   "scope": "shot",
+   "what": "Camera vehicle pursues a moving car at speed.",
+   "prompt": "camera car chases the speeding vehicle from behind at high speed, low to the road",
+   "camera_move": true
+  },
+  {
+   "id": "car-grip",
+   "name": "Car Grip",
+   "category": "camera-movement",
+   "scope": "shot",
+   "what": "Camera rigged to the outside of a car (hood, door) looking at driver or road.",
+   "prompt": "camera rigged to the car's hood, looking back through the windshield at the driver as the road blurs",
+   "camera_move": true
+  },
+  {
+   "id": "road-rush",
+   "name": "Road Rush",
+   "category": "camera-movement",
+   "scope": "shot",
+   "what": "Camera skims low and fast over the road surface.",
+   "prompt": "camera rushes low and fast over the road surface, asphalt streaking beneath",
+   "camera_move": true
+  },
+  {
+   "id": "flying-cam-transition",
+   "name": "Flying Cam Transition",
+   "category": "camera-movement",
+   "scope": "shot",
+   "what": "Camera flies continuously from one location or scene into another.",
+   "prompt": "the camera flies continuously from one location into the next in a seamless transition",
+   "camera_move": true
+  },
+  {
+   "id": "through-object-in",
+   "name": "Through Object In",
+   "category": "camera-movement",
+   "scope": "shot",
+   "what": "Camera moves into and through an object (keyhole, glass, screen) into a new space.",
+   "prompt": "camera moves forward through the object and emerges inside a new space",
+   "camera_move": true
+  },
+  {
+   "id": "through-object-out",
+   "name": "Through Object Out",
+   "category": "camera-movement",
+   "scope": "shot",
+   "what": "Camera pulls back out through an object to reveal where we were.",
+   "prompt": "camera pulls backward out through the object, revealing the outside space",
+   "camera_move": true
+  },
+  {
+   "id": "super-dolly-in",
+   "name": "Super Dolly In",
+   "category": "camera-movement",
+   "scope": "shot",
+   "what": "Exaggerated, fast, long dolly in for dramatic emphasis.",
+   "prompt": "fast, long dramatic dolly in rushing toward the subject",
+   "camera_move": true
+  },
+  {
+   "id": "super-dolly-out",
+   "name": "Super Dolly Out",
+   "category": "camera-movement",
+   "scope": "shot",
+   "what": "Exaggerated, fast, long dolly out for a dramatic reveal.",
+   "prompt": "fast, long dramatic dolly out rushing away from the subject to a huge reveal",
+   "camera_move": true
+  },
+  {
+   "id": "dolly-zoom-in",
+   "name": "Dolly Zoom In",
+   "category": "camera-movement",
+   "scope": "shot",
+   "what": "Dolly in while zooming out: background expands around a same-size subject.",
+   "prompt": "dolly zoom in: camera dollies forward while zooming out, background expanding around a same-size subject",
+   "camera_move": true
+  },
+  {
+   "id": "dolly-zoom-out",
+   "name": "Dolly Zoom Out",
+   "category": "camera-movement",
+   "scope": "shot",
+   "what": "Dolly out while zooming in: background compresses toward the subject.",
+   "prompt": "dolly zoom out: camera dollies back while zooming in, the background compressing behind the subject",
+   "camera_move": true
+  },
+  {
+   "id": "yoyo-zoom",
+   "name": "YoYo Zoom",
+   "category": "camera-movement",
+   "scope": "shot",
+   "what": "Rapid in-out-in zoom pulses for rhythm or comedy.",
+   "prompt": "rapid yo-yo zoom pulsing in and out on the subject",
+   "no_dialogue": true,
+   "camera_move": true
+  },
+  {
+   "id": "rapid-zoom-in",
+   "name": "Rapid Zoom In",
+   "category": "camera-movement",
+   "scope": "shot",
+   "what": "Fast zoom toward the subject, quicker than slow zoom but smoother than a crash zoom.",
+   "prompt": "fast zoom in toward the subject",
+   "camera_move": true
+  },
+  {
+   "id": "rapid-zoom-out",
+   "name": "Rapid Zoom Out",
+   "category": "camera-movement",
+   "scope": "shot",
+   "what": "Fast zoom away revealing surroundings.",
+   "prompt": "fast zoom out revealing the surroundings",
+   "camera_move": true
+  },
+  {
+   "id": "head-tracking",
+   "name": "Head Tracking",
+   "category": "camera-movement",
+   "scope": "shot",
+   "what": "Camera locks onto and follows a character's head movement closely.",
+   "prompt": "camera tracks tightly with the character's head as it turns and moves",
+   "camera_move": true
+  },
+  {
+   "id": "hero-cam",
+   "name": "Hero Cam",
+   "category": "camera-movement",
+   "scope": "shot",
+   "what": "Low, rising, slow-motion move that glorifies a character's entrance.",
+   "prompt": "heroic low-angle camera rising slowly as the character strides in, slight slow motion",
+   "camera_move": true
+  },
+  {
+   "id": "robo-arm",
+   "name": "Robo Arm",
+   "category": "camera-movement",
+   "scope": "shot",
+   "what": "Precise motion-control robotic arm movement, often fast and repeatable.",
+   "prompt": "precise motion-control robotic arm move, perfectly smooth and fast",
+   "camera_move": true
+  },
+  {
+   "id": "wiggle",
+   "name": "Wiggle",
+   "category": "camera-movement",
+   "scope": "shot",
+   "what": "Camera rocks a few centimetres between two positions, giving a still image subtle 3D depth.",
+   "prompt": "the camera rocks a few centimetres between two nearby positions, near objects shifting slightly against a still background",
+   "camera_move": true
+  },
+  {
+   "id": "3d-rotation",
+   "name": "3D Rotation",
+   "category": "camera-movement",
+   "scope": "shot",
+   "what": "The scene or subject appears to rotate in three dimensions around the camera.",
+   "prompt": "the scene rotates in three dimensions around the subject",
+   "camera_move": true
+  },
+  {
+   "id": "crane-over-the-head",
+   "name": "Crane Over The Head",
+   "category": "camera-movement",
+   "scope": "shot",
+   "what": "Camera rises and passes directly over a character's head to reveal what they face.",
+   "prompt": "crane rising directly over the character's head to reveal what they are facing",
+   "camera_move": true
+  },
+  {
+   "id": "earth-zoom",
+   "name": "Earth Zoom",
+   "category": "camera-movement",
+   "scope": "shot",
+   "what": "Continuous zoom from space down to a single location (or the reverse).",
+   "prompt": "continuous zoom from outer space down through clouds to the exact location",
+   "no_dialogue": true,
+   "camera_move": true
+  },
+  {
+   "id": "jib-down",
+   "name": "Jib Down",
+   "category": "camera-movement",
+   "scope": "shot",
+   "what": "Short jib move descending onto the subject.",
+   "prompt": "jib arm descending smoothly toward the subject",
+   "camera_move": true
+  },
+  {
+   "id": "jib-up",
+   "name": "Jib Up",
+   "category": "camera-movement",
+   "scope": "shot",
+   "what": "Short jib move rising away from the subject.",
+   "prompt": "jib arm rising smoothly away from the subject",
+   "camera_move": true
+  },
+  {
+   "id": "extreme-close-up",
+   "name": "Extreme Close-Up",
+   "category": "framing",
+   "scope": "shot",
+   "what": "Only a detail fills the frame: eyes, lips, a ring.",
+   "prompt": "extreme close-up filling the frame with a single detail"
+  },
+  {
+   "id": "choker-shot",
+   "name": "Choker Shot",
+   "category": "framing",
+   "scope": "shot",
+   "what": "Tight framing from just below the chin to the top of the forehead.",
+   "prompt": "choker close-up, framed from just under the chin to the forehead"
+  },
+  {
+   "id": "close-up",
+   "name": "Close-Up",
+   "category": "framing",
+   "scope": "shot",
+   "what": "Face fills the frame; emotion and decisions.",
+   "prompt": "close-up on the face"
+  },
+  {
+   "id": "medium-close-up",
+   "name": "Medium Close-Up",
+   "category": "framing",
+   "scope": "shot",
+   "what": "Head and chest; the primary dialogue frame.",
+   "prompt": "medium close-up from the chest up"
+  },
+  {
+   "id": "medium-shot",
+   "name": "Medium Shot",
+   "category": "framing",
+   "scope": "shot",
+   "what": "Waist up; body language plus face.",
+   "prompt": "medium shot from the waist up"
+  },
+  {
+   "id": "cowboy-shot",
+   "name": "Cowboy Shot",
+   "category": "framing",
+   "scope": "shot",
+   "what": "Mid-thigh up, classic Western framing (gun-belt height).",
+   "prompt": "cowboy shot framed from mid-thigh up"
+  },
+  {
+   "id": "full-body",
+   "name": "Full Body",
+   "category": "framing",
+   "scope": "shot",
+   "what": "Entire figure head to toe, little environment.",
+   "prompt": "full body shot, head to toe"
+  },
+  {
+   "id": "long-shot",
+   "name": "Long Shot",
+   "category": "framing",
+   "scope": "shot",
+   "what": "Figure small in frame with substantial environment.",
+   "prompt": "long shot, the figure small within the environment"
+  },
+  {
+   "id": "extreme-long-shot",
+   "name": "Extreme Long Shot",
+   "category": "framing",
+   "scope": "shot",
+   "what": "Vast landscape; people are tiny or absent.",
+   "prompt": "extreme long shot, a tiny figure in a vast landscape"
+  },
+  {
+   "id": "establishing-shot",
+   "name": "Establishing Shot",
+   "category": "framing",
+   "scope": "shot",
+   "what": "Opens a scene by showing where and when we are.",
+   "prompt": "establishing shot of the location, showing place and time of day"
+  },
+  {
+   "id": "master-shot",
+   "name": "Master Shot",
+   "category": "framing",
+   "scope": "shot",
+   "what": "Wide continuous coverage of the whole scene's action.",
+   "prompt": "wide master shot covering the whole scene"
+  },
+  {
+   "id": "two-shot",
+   "name": "Two-Shot",
+   "category": "framing",
+   "scope": "shot",
+   "what": "Two characters share the frame.",
+   "prompt": "two-shot with both characters in frame"
+  },
+  {
+   "id": "three-shot",
+   "name": "Three-Shot",
+   "category": "framing",
+   "scope": "shot",
+   "what": "Three characters share the frame.",
+   "prompt": "three-shot with all three characters in frame"
+  },
+  {
+   "id": "group-shot",
+   "name": "Group Shot",
+   "category": "framing",
+   "scope": "shot",
+   "what": "Many characters in one composed frame.",
+   "prompt": "composed group shot of the whole group"
+  },
+  {
+   "id": "insert-shot",
+   "name": "Insert Shot",
+   "category": "framing",
+   "scope": "shot",
+   "what": "Close detail of an object or action inside a scene.",
+   "prompt": "insert shot of the object, no faces in frame"
+  },
+  {
+   "id": "cutaway",
+   "name": "Cutaway",
+   "category": "framing",
+   "scope": "shot",
+   "what": "Brief shot of something else in the scene, away from the main action.",
+   "prompt": "cutaway to a related detail elsewhere in the scene"
+  },
+  {
+   "id": "reaction-shot",
+   "name": "Reaction Shot",
+   "category": "framing",
+   "scope": "shot",
+   "what": "Shows a character's response to what happened.",
+   "prompt": "reaction shot of the listener, lips closed, reacting silently"
+  },
+  {
+   "id": "over-the-shoulder-coverage",
+   "name": "Over-the-Shoulder Coverage",
+   "category": "framing",
+   "scope": "shot",
+   "what": "Frames one character past the shoulder of another.",
+   "prompt": "over-the-shoulder shot past one character toward the other"
+  },
+  {
+   "id": "single",
+   "name": "Single",
+   "category": "framing",
+   "scope": "shot",
+   "what": "One character alone in frame within a dialogue scene.",
+   "prompt": "clean single of one character"
+  },
+  {
+   "id": "cut-ins",
+   "name": "Cut-ins",
+   "category": "framing",
+   "scope": "shot",
+   "what": "Tight shots of parts of the action (hands, objects) within the scene.",
+   "prompt": "cut-in to the character's hands performing the action"
+  },
+  {
+   "id": "gesture",
+   "name": "Gesture",
+   "category": "framing",
+   "scope": "shot",
+   "what": "Framing that isolates a meaningful gesture.",
+   "prompt": "framing isolating a meaningful hand gesture"
+  },
+  {
+   "id": "interview",
+   "name": "Interview",
+   "category": "framing",
+   "scope": "shot",
+   "what": "Subject framed slightly off-centre looking just off-lens, documentary style.",
+   "prompt": "interview framing, subject slightly off-centre, looking just off-lens at the interviewer"
+  },
+  {
+   "id": "product",
+   "name": "Product",
+   "category": "framing",
+   "scope": "shot",
+   "what": "Clean, hero framing of a product.",
+   "prompt": "clean hero product shot, the product centered and perfectly lit"
+  },
+  {
+   "id": "video-portraits",
+   "name": "Video Portraits",
+   "category": "framing",
+   "scope": "shot",
+   "what": "Living portrait: subject holds still, minimal motion, like a moving photograph.",
+   "prompt": "living video portrait, the subject holding still with subtle breathing and blinking"
+  },
+  {
+   "id": "wide-shot",
+   "name": "Wide Shot",
+   "category": "framing",
+   "scope": "shot",
+   "what": "Subject and surroundings both clearly visible.",
+   "prompt": "wide shot showing the subject and surroundings"
+  },
+  {
+   "id": "eye-level",
+   "name": "Eye Level",
+   "category": "camera-angles",
+   "scope": "shot",
+   "what": "Neutral camera height at the subject's eyes.",
+   "prompt": "eye-level camera"
+  },
+  {
+   "id": "high-angle",
+   "name": "High Angle",
+   "category": "camera-angles",
+   "scope": "shot",
+   "what": "Camera looks down on the subject; vulnerability or smallness.",
+   "prompt": "high-angle camera looking down on the subject"
+  },
+  {
+   "id": "low-angle",
+   "name": "Low Angle",
+   "category": "camera-angles",
+   "scope": "shot",
+   "what": "Camera looks up at the subject; power or menace.",
+   "prompt": "low-angle camera looking up at the subject, making them imposing"
+  },
+  {
+   "id": "birds-eye-view",
+   "name": "Bird's-Eye View",
+   "category": "camera-angles",
+   "scope": "shot",
+   "what": "Directly or steeply overhead from great height.",
+   "prompt": "bird's-eye view from high above"
+  },
+  {
+   "id": "worms-eye-view",
+   "name": "Worm's-Eye View",
+   "category": "camera-angles",
+   "scope": "shot",
+   "what": "From the ground looking steeply up.",
+   "prompt": "worm's-eye view from ground level looking steeply up"
+  },
+  {
+   "id": "overhead-top-down",
+   "name": "Overhead Top-Down",
+   "category": "camera-angles",
+   "scope": "shot",
+   "what": "Camera directly above, looking straight down.",
+   "prompt": "overhead top-down shot looking straight down"
+  },
+  {
+   "id": "ground-level",
+   "name": "Ground Level",
+   "category": "camera-angles",
+   "scope": "shot",
+   "what": "Camera placed on the ground, level with the floor.",
+   "prompt": "camera at ground level, lens just above the floor"
+  },
+  {
+   "id": "dutch-angle",
+   "name": "Dutch Angle",
+   "category": "camera-angles",
+   "scope": "shot",
+   "what": "Camera tilted so the horizon is diagonal; unease.",
+   "prompt": "Dutch angle, the horizon tilted diagonally"
+  },
+  {
+   "id": "point-of-view",
+   "name": "Point of View",
+   "category": "camera-angles",
+   "scope": "shot",
+   "what": "We see exactly what the character sees.",
+   "prompt": "point-of-view shot through the character's eyes"
+  },
+  {
+   "id": "profile",
+   "name": "Profile",
+   "category": "camera-angles",
+   "scope": "shot",
+   "what": "Subject seen in full side profile.",
+   "prompt": "subject in full side profile"
+  },
+  {
+   "id": "three-quarter-angle",
+   "name": "Three-Quarter Angle",
+   "category": "camera-angles",
+   "scope": "shot",
+   "what": "Subject turned about 45° from camera; the most natural AI framing.",
+   "prompt": "three-quarter angle, the subject turned about 45 degrees from the camera"
+  },
+  {
+   "id": "reverse-angle",
+   "name": "Reverse Angle",
+   "category": "camera-angles",
+   "scope": "shot",
+   "what": "Opposite view, usually the other side of a conversation.",
+   "prompt": "reverse angle from the opposite side"
+  },
+  {
+   "id": "trunk-shot",
+   "name": "Trunk Shot",
+   "category": "camera-angles",
+   "scope": "shot",
+   "what": "From inside a car trunk looking up at characters.",
+   "prompt": "trunk shot from inside the car boot looking up at the characters"
+  },
+  {
+   "id": "hip-level",
+   "name": "Hip Level",
+   "category": "camera-angles",
+   "scope": "shot",
+   "what": "Camera at hip height; casual, Western, or gunfight tension.",
+   "prompt": "camera at hip level"
+  },
+  {
+   "id": "shoulder-level",
+   "name": "Shoulder Level",
+   "category": "camera-angles",
+   "scope": "shot",
+   "what": "Camera at shoulder height, slightly below the eyes.",
+   "prompt": "camera at shoulder level"
+  },
+  {
+   "id": "first-person",
+   "name": "First-Person",
+   "category": "camera-angles",
+   "scope": "shot",
+   "what": "Immersive first-person view with hands or body visible.",
+   "prompt": "first-person view, the character's own hands visible in frame"
+  },
+  {
+   "id": "fourth-wall",
+   "name": "Fourth Wall",
+   "category": "camera-angles",
+   "scope": "shot",
+   "what": "Character looks directly into the lens and addresses the audience (use only on purpose).",
+   "prompt": "the character deliberately breaks the fourth wall, looking straight into the lens"
+  },
+  {
+   "id": "object-pov",
+   "name": "Object POV",
+   "category": "camera-angles",
+   "scope": "shot",
+   "what": "Camera sees from an object's position (inside a fridge, a phone, a safe).",
+   "prompt": "point of view from inside the object, looking out at the character"
+  },
+  {
+   "id": "incline",
+   "name": "Incline",
+   "category": "camera-angles",
+   "scope": "shot",
+   "what": "Frame rotated just a few degrees; a faint slope rather than a full Dutch angle.",
+   "prompt": "frame rotated just a few degrees, horizon subtly tilted"
+  },
+  {
+   "id": "three-point-lighting",
+   "name": "Three-Point Lighting",
+   "category": "lighting",
+   "scope": "shot",
+   "what": "Key, fill and back light together; the classic balanced setup.",
+   "prompt": "classic three-point lighting with key, fill and backlight"
+  },
+  {
+   "id": "key-light",
+   "name": "Key Light",
+   "category": "lighting",
+   "scope": "shot",
+   "what": "The main, brightest light shaping the subject.",
+   "prompt": "a strong key light from one side shaping the face"
+  },
+  {
+   "id": "fill-light",
+   "name": "Fill Light",
+   "category": "lighting",
+   "scope": "shot",
+   "what": "Softer light that lifts shadows from the key.",
+   "prompt": "soft fill light gently lifting the shadows"
+  },
+  {
+   "id": "backlight",
+   "name": "Backlight",
+   "category": "lighting",
+   "scope": "shot",
+   "what": "Light from behind separating the subject from the background.",
+   "prompt": "backlight outlining the subject from behind"
+  },
+  {
+   "id": "rim-light",
+   "name": "Rim Light",
+   "category": "lighting",
+   "scope": "shot",
+   "what": "Edge light tracing the subject's outline.",
+   "prompt": "bright rim light tracing the edge of the subject"
+  },
+  {
+   "id": "kicker",
+   "name": "Kicker",
+   "category": "lighting",
+   "scope": "shot",
+   "what": "Side-back light skimming one cheek or edge.",
+   "prompt": "a kicker light skimming one side of the face from behind"
+  },
+  {
+   "id": "hair-light",
+   "name": "Hair Light",
+   "category": "lighting",
+   "scope": "shot",
+   "what": "Top-back light that makes hair glow.",
+   "prompt": "hair light from above and behind making the hair glow"
+  },
+  {
+   "id": "eye-light",
+   "name": "Eye Light",
+   "category": "lighting",
+   "scope": "shot",
+   "what": "Small light that puts catchlights in the eyes.",
+   "prompt": "small eye light creating sparkling catchlights"
+  },
+  {
+   "id": "high-key-lighting",
+   "name": "High-Key Lighting",
+   "category": "lighting",
+   "scope": "shot",
+   "what": "Bright, low-contrast, few shadows; comedy, ads, joy.",
+   "prompt": "bright high-key lighting, low contrast, minimal shadows"
+  },
+  {
+   "id": "low-key-lighting",
+   "name": "Low-Key Lighting",
+   "category": "lighting",
+   "scope": "shot",
+   "what": "Dark, high-contrast, deep shadows; drama, noir, horror.",
+   "prompt": "dramatic low-key lighting, deep shadows, high contrast"
+  },
+  {
+   "id": "chiaroscuro",
+   "name": "Chiaroscuro",
+   "category": "lighting",
+   "scope": "shot",
+   "what": "Painterly extreme light-dark contrast.",
+   "prompt": "chiaroscuro lighting, painterly contrast between deep shadow and pools of light"
+  },
+  {
+   "id": "rembrandt-lighting",
+   "name": "Rembrandt Lighting",
+   "category": "lighting",
+   "scope": "shot",
+   "what": "Key at 45° high, leaving a triangle of light on the shadow cheek.",
+   "prompt": "Rembrandt lighting with a small triangle of light on the shadow-side cheek"
+  },
+  {
+   "id": "butterfly-lighting",
+   "name": "Butterfly Lighting",
+   "category": "lighting",
+   "scope": "shot",
+   "what": "Key high and in front, a small butterfly shadow under the nose; glamour.",
+   "prompt": "butterfly lighting from high in front, a soft shadow under the nose"
+  },
+  {
+   "id": "loop-lighting",
+   "name": "Loop Lighting",
+   "category": "lighting",
+   "scope": "shot",
+   "what": "Key slightly to the side, a small loop shadow from the nose; flattering.",
+   "prompt": "loop lighting, key slightly to one side, small nose shadow"
+  },
+  {
+   "id": "split-lighting",
+   "name": "Split Lighting",
+   "category": "lighting",
+   "scope": "shot",
+   "what": "Light hits exactly half the face; duality, mystery.",
+   "prompt": "split lighting, exactly half the face lit and half in shadow"
+  },
+  {
+   "id": "short-lighting",
+   "name": "Short Lighting",
+   "category": "lighting",
+   "scope": "shot",
+   "what": "Key lights the side of the face turned away from camera; slimming, moody.",
+   "prompt": "short lighting on the side of the face turned away from camera"
+  },
+  {
+   "id": "broad-lighting",
+   "name": "Broad Lighting",
+   "category": "lighting",
+   "scope": "shot",
+   "what": "Key lights the side of the face turned toward camera; open, bright.",
+   "prompt": "broad lighting on the side of the face turned toward camera"
+  },
+  {
+   "id": "silhouette",
+   "name": "Silhouette",
+   "category": "lighting",
+   "scope": "shot",
+   "what": "Subject dark against a bright background.",
+   "prompt": "subject in full silhouette against a bright background"
+  },
+  {
+   "id": "motivated-lighting",
+   "name": "Motivated Lighting",
+   "category": "lighting",
+   "scope": "shot",
+   "what": "Light that appears to come from a visible or logical source.",
+   "prompt": "motivated lighting that appears to come from the visible lamp and window"
+  },
+  {
+   "id": "practical-lighting",
+   "name": "Practical Lighting",
+   "category": "lighting",
+   "scope": "shot",
+   "what": "Lamps, candles and screens in frame that light the scene.",
+   "prompt": "practical lamps in frame lighting the scene"
+  },
+  {
+   "id": "available-light",
+   "name": "Available Light",
+   "category": "lighting",
+   "scope": "shot",
+   "what": "Only the light that exists on location.",
+   "prompt": "available natural light only, no added film lights"
+  },
+  {
+   "id": "naturalistic-ambient",
+   "name": "Naturalistic Ambient",
+   "category": "lighting",
+   "scope": "shot",
+   "what": "Soft, believable everyday light with no visible styling.",
+   "prompt": "naturalistic ambient light, soft and believable"
+  },
+  {
+   "id": "bounce-light",
+   "name": "Bounce Light",
+   "category": "lighting",
+   "scope": "shot",
+   "what": "Light reflected off a surface for soft, warm fill.",
+   "prompt": "warm bounced light reflected softly onto the face"
+  },
+  {
+   "id": "hard-light",
+   "name": "Hard Light",
+   "category": "lighting",
+   "scope": "shot",
+   "what": "Small direct source with crisp shadows.",
+   "prompt": "hard direct light casting crisp defined shadows"
+  },
+  {
+   "id": "soft-light",
+   "name": "Soft Light",
+   "category": "lighting",
+   "scope": "shot",
+   "what": "Large diffused source with gentle shadows.",
+   "prompt": "large soft diffused light, gentle shadow falloff"
+  },
+  {
+   "id": "side-lighting",
+   "name": "Side Lighting",
+   "category": "lighting",
+   "scope": "shot",
+   "what": "Light from 90° to the side; texture and drama.",
+   "prompt": "strong side lighting from 90 degrees revealing texture"
+  },
+  {
+   "id": "top-light",
+   "name": "Top Light",
+   "category": "lighting",
+   "scope": "shot",
+   "what": "Light from directly above; harsh, interrogation or noon.",
+   "prompt": "harsh top light from directly overhead, shadowed eye sockets"
+  },
+  {
+   "id": "underlighting",
+   "name": "Underlighting",
+   "category": "lighting",
+   "scope": "shot",
+   "what": "Light from below; horror or campfire stories.",
+   "prompt": "eerie underlighting from below the face"
+  },
+  {
+   "id": "cross-lighting",
+   "name": "Cross Lighting",
+   "category": "lighting",
+   "scope": "shot",
+   "what": "Two lights from opposite sides crossing on the subject.",
+   "prompt": "cross lighting from two opposite sides"
+  },
+  {
+   "id": "window-light",
+   "name": "Window Light",
+   "category": "lighting",
+   "scope": "shot",
+   "what": "Soft directional daylight through a window.",
+   "prompt": "soft directional daylight through a window"
+  },
+  {
+   "id": "candlelight",
+   "name": "Candlelight",
+   "category": "lighting",
+   "scope": "shot",
+   "what": "Warm flickering low light from candles.",
+   "prompt": "warm flickering candlelight, around 1800K"
+  },
+  {
+   "id": "neon-practicals",
+   "name": "Neon Practicals",
+   "category": "lighting",
+   "scope": "shot",
+   "what": "Coloured neon signs as light sources.",
+   "prompt": "coloured neon signs casting magenta and cyan light"
+  },
+  {
+   "id": "golden-hour",
+   "name": "Golden Hour",
+   "category": "lighting",
+   "scope": "shot",
+   "what": "Warm, low sun shortly after sunrise or before sunset.",
+   "prompt": "warm golden-hour sunlight, low sun, long shadows"
+  },
+  {
+   "id": "blue-hour",
+   "name": "Blue Hour",
+   "category": "lighting",
+   "scope": "shot",
+   "what": "Cool twilight after sunset or before sunrise.",
+   "prompt": "cool blue-hour twilight, deep blue sky"
+  },
+  {
+   "id": "dappled-light",
+   "name": "Dappled Light",
+   "category": "lighting",
+   "scope": "shot",
+   "what": "Light broken into patches through leaves or lattice.",
+   "prompt": "dappled light filtering through leaves onto the subject"
+  },
+  {
+   "id": "gobo-lighting",
+   "name": "Gobo Lighting",
+   "category": "lighting",
+   "scope": "shot",
+   "what": "Light shaped by a cut-out pattern (blinds, windows, foliage).",
+   "prompt": "patterned gobo light, venetian-blind stripes across the face"
+  },
+  {
+   "id": "volumetric-light",
+   "name": "Volumetric Light",
+   "category": "lighting",
+   "scope": "shot",
+   "what": "Visible beams of light through haze or dust.",
+   "prompt": "volumetric light beams cutting through haze"
+  },
+  {
+   "id": "cameo-lighting",
+   "name": "Cameo Lighting",
+   "category": "lighting",
+   "scope": "shot",
+   "what": "Subject lit in a pool of light against a dark background.",
+   "prompt": "cameo lighting, the subject in a pool of light against total darkness"
+  },
+  {
+   "id": "epiphany",
+   "name": "Epiphany",
+   "category": "lighting",
+   "scope": "shot",
+   "what": "A dim scene suddenly brightens on a face at the moment of realisation.",
+   "prompt": "the scene starts dim, then a sudden shaft of light lands on the face at the moment of realisation"
+  },
+  {
+   "id": "spotlight",
+   "name": "Spotlight",
+   "category": "lighting",
+   "scope": "shot",
+   "what": "A hard, round pool of light isolating the subject, like a stage spot.",
+   "prompt": "a hard theatrical spotlight isolating the subject"
+  },
+  {
+   "id": "glam",
+   "name": "Glam",
+   "category": "lighting",
+   "scope": "shot",
+   "what": "Large soft key near and slightly above the lens; flattering, bright catchlights.",
+   "prompt": "glamour lighting, large soft key just above the lens, bright catchlights, smooth flattering skin"
+  },
+  {
+   "id": "rule-of-thirds",
+   "name": "Rule of Thirds",
+   "category": "composition",
+   "scope": "shot",
+   "what": "Key elements placed on the third lines and intersections.",
+   "prompt": "composed on the rule of thirds, subject on the left third"
+  },
+  {
+   "id": "golden-ratio",
+   "name": "Golden Ratio",
+   "category": "composition",
+   "scope": "shot",
+   "what": "Spiral-based placement for natural visual flow.",
+   "prompt": "golden-ratio composition"
+  },
+  {
+   "id": "central-framing",
+   "name": "Central Framing",
+   "category": "composition",
+   "scope": "shot",
+   "what": "Subject dead centre for power, confrontation or symmetry.",
+   "prompt": "subject framed dead centre"
+  },
+  {
+   "id": "centered-composition",
+   "name": "Centered Composition",
+   "category": "composition",
+   "scope": "shot",
+   "what": "Balanced frame with the main element in the middle.",
+   "prompt": "centered composition with balanced space on both sides"
+  },
+  {
+   "id": "symmetry",
+   "name": "Symmetry",
+   "category": "composition",
+   "scope": "shot",
+   "what": "Mirror-balanced frame; order, control, unease.",
+   "prompt": "perfectly symmetrical composition"
+  },
+  {
+   "id": "asymmetry",
+   "name": "Asymmetry",
+   "category": "composition",
+   "scope": "shot",
+   "what": "Deliberately unbalanced frame for tension or dynamism.",
+   "prompt": "deliberately asymmetrical composition"
+  },
+  {
+   "id": "leading-lines",
+   "name": "Leading Lines",
+   "category": "composition",
+   "scope": "shot",
+   "what": "Lines in the scene guide the eye to the subject.",
+   "prompt": "leading lines in the architecture guiding the eye to the subject"
+  },
+  {
+   "id": "frame-within-frame",
+   "name": "Frame within Frame",
+   "category": "composition",
+   "scope": "shot",
+   "what": "Doorways, windows or arches frame the subject.",
+   "prompt": "the subject framed within a doorway"
+  },
+  {
+   "id": "negative-space",
+   "name": "Negative Space",
+   "category": "composition",
+   "scope": "shot",
+   "what": "Large empty area around the subject; isolation.",
+   "prompt": "large negative space around a small subject"
+  },
+  {
+   "id": "foreground-interest",
+   "name": "Foreground Interest",
+   "category": "composition",
+   "scope": "shot",
+   "what": "An element in the near foreground adds depth.",
+   "prompt": "out-of-focus foreground element adding depth"
+  },
+  {
+   "id": "layered-depth",
+   "name": "Layered Depth",
+   "category": "composition",
+   "scope": "shot",
+   "what": "Distinct foreground, midground and background layers.",
+   "prompt": "layered depth with foreground, midground and background action"
+  },
+  {
+   "id": "diagonal-composition",
+   "name": "Diagonal Composition",
+   "category": "composition",
+   "scope": "shot",
+   "what": "Strong diagonals for energy and movement.",
+   "prompt": "strong diagonal composition"
+  },
+  {
+   "id": "triangular-composition",
+   "name": "Triangular Composition",
+   "category": "composition",
+   "scope": "shot",
+   "what": "Three elements forming a stable triangle.",
+   "prompt": "three figures arranged in a triangular composition"
+  },
+  {
+   "id": "headroom",
+   "name": "Headroom",
+   "category": "composition",
+   "scope": "shot",
+   "what": "Space between the top of the head and the frame edge.",
+   "prompt": "balanced headroom above the subject"
+  },
+  {
+   "id": "lead-room",
+   "name": "Lead Room",
+   "category": "composition",
+   "scope": "shot",
+   "what": "Space in front of a moving subject in the direction of travel.",
+   "prompt": "generous lead room in the direction the subject is moving"
+  },
+  {
+   "id": "short-siding",
+   "name": "Short Siding",
+   "category": "composition",
+   "scope": "shot",
+   "what": "Subject looks toward the near edge of frame; confinement, unease.",
+   "prompt": "short-sided framing, the subject looking toward the near edge of frame"
+  },
+  {
+   "id": "visual-weight",
+   "name": "Visual Weight",
+   "category": "composition",
+   "scope": "shot",
+   "what": "Balancing bright, large or saturated elements across the frame.",
+   "prompt": "visual weight balanced across the frame"
+  },
+  {
+   "id": "repetition-and-pattern",
+   "name": "Repetition and Pattern",
+   "category": "composition",
+   "scope": "shot",
+   "what": "Repeated shapes or objects create rhythm.",
+   "prompt": "repeating pattern of identical shapes filling the frame"
+  },
+  {
+   "id": "figure-ground",
+   "name": "Figure-Ground",
+   "category": "composition",
+   "scope": "shot",
+   "what": "Clear separation between subject and background.",
+   "prompt": "strong figure-ground separation"
+  },
+  {
+   "id": "tonal-contrast",
+   "name": "Tonal Contrast",
+   "category": "composition",
+   "scope": "shot",
+   "what": "Light subject against dark background or vice versa.",
+   "prompt": "light subject against a dark background, strong tonal contrast"
+  },
+  {
+   "id": "one-point-perspective",
+   "name": "One-Point Perspective",
+   "category": "composition",
+   "scope": "shot",
+   "what": "All lines converge to a single central vanishing point.",
+   "prompt": "one-point perspective, lines converging to the centre"
+  },
+  {
+   "id": "vanishing-point",
+   "name": "Vanishing Point",
+   "category": "composition",
+   "scope": "shot",
+   "what": "Composition built around where parallel lines meet.",
+   "prompt": "composition built around a distant vanishing point"
+  },
+  {
+   "id": "dirty-frame",
+   "name": "Dirty Frame",
+   "category": "composition",
+   "scope": "shot",
+   "what": "Something partially blocks the frame edge, like an out-of-focus shoulder.",
+   "prompt": "dirty frame with an out-of-focus shoulder partially blocking the edge"
+  },
+  {
+   "id": "clean-frame",
+   "name": "Clean Frame",
+   "category": "composition",
+   "scope": "shot",
+   "what": "Unobstructed view of the subject.",
+   "prompt": "clean, unobstructed frame of the subject"
+  },
+  {
+   "id": "look-space",
+   "name": "Look Space",
+   "category": "composition",
+   "scope": "shot",
+   "what": "Space in front of a character's gaze.",
+   "prompt": "generous look space in the direction of the character's gaze"
+  },
+  {
+   "id": "architexture",
+   "name": "Architexture",
+   "category": "composition",
+   "scope": "shot",
+   "what": "Building surfaces fill the frame; people are small scale figures.",
+   "prompt": "facades and architectural grids fill the frame, a person only a tiny scale figure"
+  },
+  {
+   "id": "reflections",
+   "name": "Reflections",
+   "category": "composition",
+   "scope": "shot",
+   "what": "Subject seen in a mirror, water or glass.",
+   "prompt": "the subject seen through a reflection in glass"
+  },
+  {
+   "id": "screen-in-screen",
+   "name": "Screen in Screen",
+   "category": "composition",
+   "scope": "shot",
+   "what": "A screen within the frame shows another image.",
+   "prompt": "a screen within the frame showing another image"
+  },
+  {
+   "id": "tableau",
+   "name": "Tableau",
+   "category": "composition",
+   "scope": "shot",
+   "what": "Staged, painting-like arrangement of figures, held still.",
+   "prompt": "staged tableau, figures arranged like a painting, held still"
+  },
+  {
+   "id": "void",
+   "name": "Void",
+   "category": "composition",
+   "scope": "shot",
+   "what": "Figure alone against an empty backdrop with no readable location.",
+   "prompt": "the figure alone against an empty black void, no readable location"
+  },
+  {
+   "id": "voyeur",
+   "name": "Voyeur",
+   "category": "composition",
+   "scope": "shot",
+   "what": "We watch from a hidden vantage point through gaps or foreground cover.",
+   "prompt": "voyeuristic framing from a hidden vantage point through a gap"
+  },
+  {
+   "id": "windows",
+   "name": "Windows",
+   "category": "composition",
+   "scope": "shot",
+   "what": "A grid of separate openings (lit rooms, panes) becomes the image.",
+   "prompt": "a grid of lit windows on a facade, each pane showing a different scene"
+  },
+  {
+   "id": "14mm-ultra-wide",
+   "name": "14mm Ultra-Wide",
+   "category": "lenses",
+   "scope": "shot",
+   "what": "Extreme width with edge distortion; scale and unease.",
+   "prompt": "14mm ultra-wide lens, exaggerated perspective"
+  },
+  {
+   "id": "24mm-wide",
+   "name": "24mm Wide",
+   "category": "lenses",
+   "scope": "shot",
+   "what": "Wide and immersive; interiors and environments.",
+   "prompt": "24mm wide lens"
+  },
+  {
+   "id": "35mm-moderate-wide",
+   "name": "35mm Moderate Wide",
+   "category": "lenses",
+   "scope": "shot",
+   "what": "Natural-wide storytelling lens.",
+   "prompt": "35mm lens, natural wide perspective"
+  },
+  {
+   "id": "50mm-normal",
+   "name": "50mm Normal",
+   "category": "lenses",
+   "scope": "shot",
+   "what": "Close to human vision; honest.",
+   "prompt": "50mm normal lens"
+  },
+  {
+   "id": "85mm-portrait",
+   "name": "85mm Portrait",
+   "category": "lenses",
+   "scope": "shot",
+   "what": "Flattering compression and shallow focus.",
+   "prompt": "85mm portrait lens, shallow depth of field"
+  },
+  {
+   "id": "135mm-telephoto",
+   "name": "135mm Telephoto",
+   "category": "lenses",
+   "scope": "shot",
+   "what": "Compressed background, strong isolation.",
+   "prompt": "135mm telephoto lens, compressed background"
+  },
+  {
+   "id": "200mm-long-telephoto",
+   "name": "200mm Long Telephoto",
+   "category": "lenses",
+   "scope": "shot",
+   "what": "Extreme compression; surveillance or heat-haze shots.",
+   "prompt": "200mm long telephoto, extreme compression"
+  },
+  {
+   "id": "anamorphic",
+   "name": "Anamorphic",
+   "category": "lenses",
+   "scope": "shot",
+   "what": "Widescreen squeeze with oval bokeh and horizontal flares.",
+   "prompt": "anamorphic lens, oval bokeh, horizontal lens flares"
+  },
+  {
+   "id": "spherical",
+   "name": "Spherical",
+   "category": "lenses",
+   "scope": "shot",
+   "what": "Standard round-glass look, clean and neutral.",
+   "prompt": "clean spherical lens look"
+  },
+  {
+   "id": "fisheye",
+   "name": "Fisheye",
+   "category": "lenses",
+   "scope": "shot",
+   "what": "Extreme curved distortion.",
+   "prompt": "fisheye lens with strong barrel distortion"
+  },
+  {
+   "id": "tilt-shift",
+   "name": "Tilt-Shift",
+   "category": "lenses",
+   "scope": "shot",
+   "what": "Selective plane of focus; miniature effect.",
+   "prompt": "tilt-shift lens, miniature-like selective focus"
+  },
+  {
+   "id": "macro",
+   "name": "Macro",
+   "category": "lenses",
+   "scope": "shot",
+   "what": "Extreme close focus on tiny details.",
+   "prompt": "macro lens revealing tiny textures"
+  },
+  {
+   "id": "probe-lens",
+   "name": "Probe Lens",
+   "category": "lenses",
+   "scope": "shot",
+   "what": "Long thin lens that gets inside tiny spaces.",
+   "prompt": "probe lens gliding low among tiny objects"
+  },
+  {
+   "id": "split-diopter",
+   "name": "Split Diopter",
+   "category": "lenses",
+   "scope": "shot",
+   "what": "Two planes in focus at once, near and far.",
+   "prompt": "split-diopter shot, both the near face and the far figure in sharp focus"
+  },
+  {
+   "id": "vintage-cine-glass",
+   "name": "Vintage Cine Glass",
+   "category": "lenses",
+   "scope": "shot",
+   "what": "Old lenses with softness, glow and character flares.",
+   "prompt": "vintage cine lens with soft glow and gentle flares"
+  },
+  {
+   "id": "telephoto-compression",
+   "name": "Telephoto Compression",
+   "category": "lenses",
+   "scope": "shot",
+   "what": "Long lens squeezes distance between layers.",
+   "prompt": "telephoto compression stacking the background close behind the subject"
+  },
+  {
+   "id": "magnification",
+   "name": "Magnification",
+   "category": "lenses",
+   "scope": "shot",
+   "what": "Image enlarged as if through a loupe or microscope.",
+   "prompt": "magnified view as if through a loupe"
+  },
+  {
+   "id": "teal-and-orange",
+   "name": "Teal and Orange",
+   "category": "color",
+   "scope": "look",
+   "what": "Warm skin against cool shadows; blockbuster contrast.",
+   "prompt": "teal-and-orange grade, warm skin against cool shadows"
+  },
+  {
+   "id": "bleach-bypass",
+   "name": "Bleach Bypass",
+   "category": "color",
+   "scope": "look",
+   "what": "Low saturation, high contrast, silvery look.",
+   "prompt": "bleach-bypass look, desaturated with high contrast"
+  },
+  {
+   "id": "monochrome",
+   "name": "Monochrome",
+   "category": "color",
+   "scope": "look",
+   "what": "Black and white.",
+   "prompt": "black-and-white monochrome"
+  },
+  {
+   "id": "sepia",
+   "name": "Sepia",
+   "category": "color",
+   "scope": "look",
+   "what": "Brown-toned antique monochrome.",
+   "prompt": "sepia-toned image"
+  },
+  {
+   "id": "desaturation",
+   "name": "Desaturation",
+   "category": "color",
+   "scope": "look",
+   "what": "Muted colours for bleakness or realism.",
+   "prompt": "heavily desaturated colours"
+  },
+  {
+   "id": "hyper-saturation",
+   "name": "Hyper-Saturation",
+   "category": "color",
+   "scope": "look",
+   "what": "Vivid, pushed colours.",
+   "prompt": "hyper-saturated vivid colours"
+  },
+  {
+   "id": "cool-blue",
+   "name": "Cool Blue",
+   "category": "color",
+   "scope": "look",
+   "what": "Overall cold blue grade.",
+   "prompt": "cold blue colour grade"
+  },
+  {
+   "id": "warm-amber",
+   "name": "Warm Amber",
+   "category": "color",
+   "scope": "look",
+   "what": "Overall warm golden grade.",
+   "prompt": "warm amber colour grade"
+  },
+  {
+   "id": "filmic-faded",
+   "name": "Filmic Faded",
+   "category": "color",
+   "scope": "look",
+   "what": "Lifted blacks, soft contrast, film-print feel.",
+   "prompt": "faded filmic look with lifted blacks and soft contrast"
+  },
+  {
+   "id": "cross-process",
+   "name": "Cross Process",
+   "category": "color",
+   "scope": "look",
+   "what": "Shifted, unnatural colour casts like cross-processed film.",
+   "prompt": "cross-processed colours with green-yellow highlights and magenta shadows"
+  },
+  {
+   "id": "day-for-night",
+   "name": "Day for Night",
+   "category": "color",
+   "scope": "look",
+   "what": "Daytime footage graded to read as night.",
+   "prompt": "day-for-night grade, dark blue moonlit look"
+  },
+  {
+   "id": "tungsten-balance",
+   "name": "Tungsten Balance",
+   "category": "color",
+   "scope": "look",
+   "what": "Warm orange cast from tungsten light balanced for daylight.",
+   "prompt": "warm tungsten colour cast"
+  },
+  {
+   "id": "moonlight-gel",
+   "name": "Moonlight Gel",
+   "category": "color",
+   "scope": "look",
+   "what": "Cool blue light imitating moonlight.",
+   "prompt": "cool blue moonlight"
+  },
+  {
+   "id": "split-toning",
+   "name": "Split Toning",
+   "category": "color",
+   "scope": "look",
+   "what": "Different hues in highlights and shadows.",
+   "prompt": "split toning, warm highlights and cool shadows"
+  },
+  {
+   "id": "natural-grade",
+   "name": "Natural Grade",
+   "category": "color",
+   "scope": "look",
+   "what": "Faithful, realistic colour.",
+   "prompt": "natural, true-to-life colour grade"
+  },
+  {
+   "id": "color-shift",
+   "name": "Color Shift",
+   "category": "color",
+   "scope": "look",
+   "what": "Colour palette shifts during the shot to mark change.",
+   "prompt": "the colour palette gradually shifts during the shot"
+  },
+  {
+   "id": "vintage",
+   "name": "Vintage",
+   "category": "color",
+   "scope": "look",
+   "what": "Period colour like old film stock.",
+   "prompt": "vintage film-stock colours"
+  },
+  {
+   "id": "palette",
+   "name": "Palette",
+   "category": "color",
+   "scope": "look",
+   "what": "A deliberate limited colour palette.",
+   "prompt": "limited deliberate colour palette"
+  },
+  {
+   "id": "overexposed",
+   "name": "Overexposed",
+   "category": "color",
+   "scope": "look",
+   "what": "Blown-out highlights; heat, dream or memory.",
+   "prompt": "overexposed, blown-out highlights"
+  },
+  {
+   "id": "slow-motion",
+   "name": "Slow Motion",
+   "category": "time-and-motion",
+   "scope": "shot",
+   "what": "Action slowed down; emphasis and beauty. Avoid during dialogue.",
+   "prompt": "slow motion",
+   "no_dialogue": true
+  },
+  {
+   "id": "fast-motion",
+   "name": "Fast Motion",
+   "category": "time-and-motion",
+   "scope": "shot",
+   "what": "Action sped up; comedy or time passing.",
+   "prompt": "fast motion, action sped up",
+   "no_dialogue": true
+  },
+  {
+   "id": "speed-ramp",
+   "name": "Speed Ramp",
+   "category": "time-and-motion",
+   "scope": "shot",
+   "what": "Speed changes mid-shot between slow and fast.",
+   "prompt": "speed ramp from real time into slow motion",
+   "no_dialogue": true
+  },
+  {
+   "id": "freeze-frame",
+   "name": "Freeze Frame",
+   "category": "time-and-motion",
+   "scope": "shot",
+   "what": "The image stops on a single frame.",
+   "prompt": "the action freezes into a still frame",
+   "no_dialogue": true
+  },
+  {
+   "id": "time-lapse",
+   "name": "Time-Lapse",
+   "category": "time-and-motion",
+   "scope": "shot",
+   "what": "Long period compressed into seconds from a fixed camera.",
+   "prompt": "time-lapse, hours compressed into seconds",
+   "no_dialogue": true
+  },
+  {
+   "id": "step-printing",
+   "name": "Step Printing",
+   "category": "time-and-motion",
+   "scope": "shot",
+   "what": "Stuttering, smeared motion from repeated frames.",
+   "prompt": "step-printed stuttering motion with smeared trails",
+   "no_dialogue": true
+  },
+  {
+   "id": "reverse-motion",
+   "name": "Reverse Motion",
+   "category": "time-and-motion",
+   "scope": "shot",
+   "what": "Action played backward.",
+   "prompt": "the action plays in reverse",
+   "no_dialogue": true
+  },
+  {
+   "id": "bullet-time",
+   "name": "Bullet Time",
+   "category": "time-and-motion",
+   "scope": "shot",
+   "what": "Time nearly stops while the camera moves around the action.",
+   "prompt": "bullet time: action frozen in mid-air while the camera sweeps around it",
+   "no_dialogue": true
+  },
+  {
+   "id": "long-take",
+   "name": "Long Take",
+   "category": "time-and-motion",
+   "scope": "shot",
+   "what": "Extended shot without a cut.",
+   "prompt": "one long continuous take"
+  },
+  {
+   "id": "oner",
+   "name": "Oner",
+   "category": "time-and-motion",
+   "scope": "shot",
+   "what": "An entire scene in a single choreographed shot.",
+   "prompt": "the entire scene in a single unbroken oner"
+  },
+  {
+   "id": "motion-blur",
+   "name": "Motion Blur",
+   "category": "time-and-motion",
+   "scope": "shot",
+   "what": "Streaking blur from movement.",
+   "prompt": "strong motion blur on moving elements"
+  },
+  {
+   "id": "stutter-stop-stutter",
+   "name": "Stutter / Stop-Stutter",
+   "category": "time-and-motion",
+   "scope": "shot",
+   "what": "Jerky stop-start motion.",
+   "prompt": "jerky stop-start stutter motion",
+   "no_dialogue": true
+  },
+  {
+   "id": "boomerang",
+   "name": "Boomerang",
+   "category": "time-and-motion",
+   "scope": "shot",
+   "what": "Action plays forward then backward in a loop.",
+   "prompt": "boomerang loop, forward then backward",
+   "no_dialogue": true
+  },
+  {
+   "id": "infinite-loop",
+   "name": "Infinite Loop",
+   "category": "time-and-motion",
+   "scope": "shot",
+   "what": "Seamless loop where the end matches the start.",
+   "prompt": "seamless infinite loop, last frame matching the first"
+  },
+  {
+   "id": "stop-motion",
+   "name": "Stop Motion",
+   "category": "time-and-motion",
+   "scope": "shot",
+   "what": "Frame-by-frame animated movement.",
+   "prompt": "stop-motion animation, frame-by-frame movement",
+   "no_dialogue": true
+  },
+  {
+   "id": "low-shutter",
+   "name": "Low Shutter",
+   "category": "time-and-motion",
+   "scope": "shot",
+   "what": "Slow shutter for dreamy trails and smeared motion.",
+   "prompt": "slow-shutter look with dreamy motion trails"
+  },
+  {
+   "id": "timelapse-glam",
+   "name": "Timelapse Glam",
+   "category": "time-and-motion",
+   "scope": "shot",
+   "what": "Fast time-lapse of a glamour transformation (make-up, styling).",
+   "prompt": "time-lapse of a glamour transformation, make-up and styling completing rapidly",
+   "no_dialogue": true
+  },
+  {
+   "id": "timelapse-human",
+   "name": "Timelapse Human",
+   "category": "time-and-motion",
+   "scope": "shot",
+   "what": "Crowds or people moving rapidly around a still subject.",
+   "prompt": "time-lapse of crowds rushing past a still figure",
+   "no_dialogue": true
+  },
+  {
+   "id": "timelapse-landscape",
+   "name": "Timelapse Landscape",
+   "category": "time-and-motion",
+   "scope": "shot",
+   "what": "Clouds, light and shadows racing over a landscape.",
+   "prompt": "landscape time-lapse with racing clouds and shifting light",
+   "no_dialogue": true
+  },
+  {
+   "id": "frozen-in-motion",
+   "name": "Frozen in Motion",
+   "category": "time-and-motion",
+   "scope": "shot",
+   "what": "Subject captured mid-action, crisp and still.",
+   "prompt": "subject frozen crisply in mid-motion",
+   "no_dialogue": true
+  },
+  {
+   "id": "moonwalk",
+   "name": "Moonwalk",
+   "category": "time-and-motion",
+   "scope": "shot",
+   "what": "A person glides backward with an upright torso, sliding feet, heels never lifting.",
+   "prompt": "the person glides smoothly backward in a moonwalk, upright torso, feet sliding"
+  },
+  {
+   "id": "lens-flare",
+   "name": "Lens Flare",
+   "category": "effects",
+   "scope": "shot",
+   "what": "Light hitting the lens creates streaks and orbs.",
+   "prompt": "natural lens flare from the light source"
+  },
+  {
+   "id": "anamorphic-flare",
+   "name": "Anamorphic Flare",
+   "category": "effects",
+   "scope": "shot",
+   "what": "Long horizontal blue streak flares.",
+   "prompt": "long horizontal anamorphic lens flares"
+  },
+  {
+   "id": "halation",
+   "name": "Halation",
+   "category": "effects",
+   "scope": "shot",
+   "what": "Red-orange glow bleeding around bright highlights, like film.",
+   "prompt": "film halation, warm glow bleeding around bright highlights"
+  },
+  {
+   "id": "film-grain",
+   "name": "Film Grain",
+   "category": "effects",
+   "scope": "shot",
+   "what": "Organic texture of film stock.",
+   "prompt": "fine organic film grain"
+  },
+  {
+   "id": "bokeh",
+   "name": "Bokeh",
+   "category": "effects",
+   "scope": "shot",
+   "what": "Soft out-of-focus light orbs in the background.",
+   "prompt": "creamy bokeh of background lights"
+  },
+  {
+   "id": "double-exposure",
+   "name": "Double Exposure",
+   "category": "effects",
+   "scope": "shot",
+   "what": "Two images layered translucently.",
+   "prompt": "double exposure blending the face with a landscape"
+  },
+  {
+   "id": "rack-focus",
+   "name": "Rack Focus",
+   "category": "effects",
+   "scope": "shot",
+   "what": "Focus shifts from one plane to another during the shot.",
+   "prompt": "rack focus shifting from the foreground object to the face behind it"
+  },
+  {
+   "id": "shallow-focus",
+   "name": "Shallow Focus",
+   "category": "effects",
+   "scope": "shot",
+   "what": "Very thin plane of focus; background melts away.",
+   "prompt": "shallow depth of field, background softly blurred"
+  },
+  {
+   "id": "deep-focus",
+   "name": "Deep Focus",
+   "category": "effects",
+   "scope": "shot",
+   "what": "Everything from near to far is sharp.",
+   "prompt": "deep focus, foreground and background both sharp"
+  },
+  {
+   "id": "forced-perspective",
+   "name": "Forced Perspective",
+   "category": "effects",
+   "scope": "shot",
+   "what": "Scale illusion from object placement and distance.",
+   "prompt": "forced perspective making the near object appear giant"
+  },
+  {
+   "id": "light-leak",
+   "name": "Light Leak",
+   "category": "effects",
+   "scope": "shot",
+   "what": "Warm orange-red bleeds of light like leaky film.",
+   "prompt": "warm analog light leaks bleeding across the frame"
+  },
+  {
+   "id": "vignette",
+   "name": "Vignette",
+   "category": "effects",
+   "scope": "shot",
+   "what": "Darkened frame edges drawing focus inward.",
+   "prompt": "subtle dark vignette around the frame edges"
+  },
+  {
+   "id": "chromatic-aberration",
+   "name": "Chromatic Aberration",
+   "category": "effects",
+   "scope": "shot",
+   "what": "Colour fringing at high-contrast edges.",
+   "prompt": "chromatic aberration with colour fringing at the edges"
+  },
+  {
+   "id": "infrared",
+   "name": "Infrared",
+   "category": "effects",
+   "scope": "shot",
+   "what": "False-colour infrared look: white foliage, dark skies.",
+   "prompt": "infrared photography look, white foliage and dark sky"
+  },
+  {
+   "id": "night-vision",
+   "name": "Night Vision",
+   "category": "effects",
+   "scope": "shot",
+   "what": "Green-tinted amplified-light image.",
+   "prompt": "green night-vision camera look with noise"
+  },
+  {
+   "id": "thermal",
+   "name": "Thermal",
+   "category": "effects",
+   "scope": "shot",
+   "what": "Heat-map false colours.",
+   "prompt": "thermal camera heat-map false colours"
+  },
+  {
+   "id": "slit-scan",
+   "name": "Slit-Scan",
+   "category": "effects",
+   "scope": "shot",
+   "what": "Streaked, time-smeared image from scanning lines.",
+   "prompt": "slit-scan effect stretching the image into streaks"
+  },
+  {
+   "id": "kaleidoscope",
+   "name": "Kaleidoscope",
+   "category": "effects",
+   "scope": "shot",
+   "what": "Mirrored repeating segments.",
+   "prompt": "kaleidoscope mirror effect"
+  },
+  {
+   "id": "light-flash",
+   "name": "Light Flash",
+   "category": "effects",
+   "scope": "shot",
+   "what": "Brief burst of white light (flash, lightning, transition).",
+   "prompt": "a sudden bright flash of white light"
+  },
+  {
+   "id": "projections",
+   "name": "Projections",
+   "category": "effects",
+   "scope": "shot",
+   "what": "Images projected onto faces, bodies or walls.",
+   "prompt": "images projected across the subject's face and the wall"
+  },
+  {
+   "id": "morph",
+   "name": "Morph",
+   "category": "effects",
+   "scope": "shot",
+   "what": "One shape or face smoothly becomes another.",
+   "prompt": "the subject smoothly morphs into another form"
+  },
+  {
+   "id": "altered-state",
+   "name": "Altered State",
+   "category": "effects",
+   "scope": "shot",
+   "what": "Distorted, swaying perception (drunk, drugged, dizzy).",
+   "prompt": "woozy altered-state distortion, swaying and smeared perception"
+  },
+  {
+   "id": "anthropo",
+   "name": "Anthropo",
+   "category": "effects",
+   "scope": "shot",
+   "what": "An object or animal framed and staged like a human actor with will and reactions.",
+   "prompt": "the object is framed like a human actor, with its own reactions and eyeline"
+  },
+  {
+   "id": "cinemagraph",
+   "name": "Cinemagraph",
+   "category": "effects",
+   "scope": "shot",
+   "what": "Still image where only one element moves.",
+   "prompt": "cinemagraph: the scene is frozen except for one moving element"
+  },
+  {
+   "id": "collage",
+   "name": "Collage",
+   "category": "effects",
+   "scope": "shot",
+   "what": "Mixed cut-out images assembled on screen.",
+   "prompt": "collage of cut-out photographic elements"
+  },
+  {
+   "id": "datamosh",
+   "name": "Datamosh",
+   "category": "effects",
+   "scope": "shot",
+   "what": "Glitched compression where frames melt into each other.",
+   "prompt": "datamosh glitch, pixels from one frame smearing into the next"
+  },
+  {
+   "id": "diorama",
+   "name": "Diorama",
+   "category": "effects",
+   "scope": "shot",
+   "what": "World looks like a miniature model set.",
+   "prompt": "miniature diorama look"
+  },
+  {
+   "id": "distortions",
+   "name": "Distortions",
+   "category": "effects",
+   "scope": "shot",
+   "what": "Warped, stretched or rippled imagery.",
+   "prompt": "warping ripple distortions across the image"
+  },
+  {
+   "id": "duplication",
+   "name": "Duplication",
+   "category": "effects",
+   "scope": "shot",
+   "what": "Multiple copies of the same subject in frame.",
+   "prompt": "multiple identical copies of the subject in the same frame"
+  },
+  {
+   "id": "echo-print",
+   "name": "Echo Print",
+   "category": "effects",
+   "scope": "shot",
+   "what": "Trailing ghost copies of a moving subject.",
+   "prompt": "echo trails of ghost copies following the moving subject"
+  },
+  {
+   "id": "feedback",
+   "name": "Feedback",
+   "category": "effects",
+   "scope": "shot",
+   "what": "Video-feedback tunnel of repeating images.",
+   "prompt": "video feedback tunnel of repeating frames"
+  },
+  {
+   "id": "floating-ui",
+   "name": "Floating UI",
+   "category": "effects",
+   "scope": "shot",
+   "what": "Holographic interface elements floating in space.",
+   "prompt": "holographic interface panels floating in the air"
+  },
+  {
+   "id": "focal-shift",
+   "name": "Focal Shift",
+   "category": "effects",
+   "scope": "shot",
+   "what": "Focus breathes or drifts to change emphasis.",
+   "prompt": "focus drifting gently between subjects"
+  },
+  {
+   "id": "generative",
+   "name": "Generative",
+   "category": "effects",
+   "scope": "shot",
+   "what": "Evolving algorithmic patterns and forms.",
+   "prompt": "evolving generative patterns flowing through the scene"
+  },
+  {
+   "id": "levitation",
+   "name": "Levitation",
+   "category": "effects",
+   "scope": "shot",
+   "what": "Subject or objects float in the air.",
+   "prompt": "the subject levitates gently above the ground"
+  },
+  {
+   "id": "masking",
+   "name": "Masking",
+   "category": "effects",
+   "scope": "shot",
+   "what": "Parts of the image revealed or hidden by shapes.",
+   "prompt": "graphic mask shapes revealing parts of the image"
+  },
+  {
+   "id": "mixed-media",
+   "name": "Mixed Media",
+   "category": "effects",
+   "scope": "shot",
+   "what": "Live action combined with drawn or painted elements.",
+   "prompt": "live action mixed with hand-drawn animated elements"
+  },
+  {
+   "id": "morphing",
+   "name": "Morphing",
+   "category": "effects",
+   "scope": "shot",
+   "what": "Continuous transformation between forms.",
+   "prompt": "continuous morphing transformation between forms"
+  },
+  {
+   "id": "object-portal",
+   "name": "Object Portal",
+   "category": "effects",
+   "scope": "shot",
+   "what": "An object opens into a doorway to another world.",
+   "prompt": "the object opens into a glowing portal to another world"
+  },
+  {
+   "id": "photogrammetry",
+   "name": "Photogrammetry",
+   "category": "effects",
+   "scope": "shot",
+   "what": "Scanned 3D-model look, point clouds and meshes.",
+   "prompt": "photogrammetry scan look, the scene rendered as a 3D point cloud"
+  },
+  {
+   "id": "ratio-switch",
+   "name": "Ratio Switch",
+   "category": "effects",
+   "scope": "shot",
+   "what": "Aspect ratio changes mid-shot (e.g. widening to cinemascope).",
+   "prompt": "the aspect ratio expands mid-shot from narrow to widescreen"
+  },
+  {
+   "id": "scale-shift",
+   "name": "Scale Shift",
+   "category": "effects",
+   "scope": "shot",
+   "what": "Subject grows or shrinks relative to the world.",
+   "prompt": "the subject shrinks dramatically relative to the world"
+  },
+  {
+   "id": "shadow-box",
+   "name": "Shadow Box",
+   "category": "effects",
+   "scope": "shot",
+   "what": "Layered cut-paper depth like a lit shadow box.",
+   "prompt": "layered shadow-box depth, flat planes lit from behind"
+  },
+  {
+   "id": "transformation",
+   "name": "Transformation",
+   "category": "effects",
+   "scope": "shot",
+   "what": "Subject changes appearance or form on screen.",
+   "prompt": "the subject transforms into a new form on screen"
+  },
+  {
+   "id": "typography",
+   "name": "Typography",
+   "category": "effects",
+   "scope": "shot",
+   "what": "Kinetic or physical text integrated into the scene.",
+   "prompt": "bold kinetic typography integrated into the scene"
+  },
+  {
+   "id": "wigglegram",
+   "name": "Wigglegram",
+   "category": "effects",
+   "scope": "shot",
+   "what": "Stereo frames alternating for a jittery 3D effect.",
+   "prompt": "wigglegram 3D effect, alternating viewpoints jittering"
+  },
+  {
+   "id": "x-ray",
+   "name": "X-Ray",
+   "category": "effects",
+   "scope": "shot",
+   "what": "See-through skeletal or internal view.",
+   "prompt": "X-ray view revealing the skeleton inside"
+  },
+  {
+   "id": "zoetrope",
+   "name": "Zoetrope",
+   "category": "effects",
+   "scope": "shot",
+   "what": "Looping animation like a spinning zoetrope.",
+   "prompt": "zoetrope-style looping animation"
+  },
+  {
+   "id": "focus-change",
+   "name": "Focus Change",
+   "category": "effects",
+   "scope": "shot",
+   "what": "Focus pulls to reveal a new subject.",
+   "prompt": "focus pulls to reveal a new subject in the frame"
+  },
+  {
+   "id": "floating-fall",
+   "name": "Floating Fall",
+   "category": "effects",
+   "scope": "shot",
+   "what": "Slow, weightless drifting fall.",
+   "prompt": "a slow weightless floating fall"
+  },
+  {
+   "id": "smash-and-grab",
+   "name": "Smash and Grab",
+   "category": "effects",
+   "scope": "shot",
+   "what": "Shaky close handheld of a sudden theft: glass breaks toward lens, quick grab and escape.",
+   "prompt": "shaky close handheld as glass shatters toward the lens and a hand grabs and escapes, strobing light freezing the shards",
+   "no_dialogue": true
+  },
+  {
+   "id": "cyclope",
+   "name": "Cyclope",
+   "category": "effects",
+   "scope": "shot",
+   "what": "Extreme fisheye with the subject pressed close, like one giant staring eye.",
+   "prompt": "extreme fisheye close to the lens inside a circular mask, the subject bulging like one giant staring eye"
+  },
+  {
+   "id": "particles",
+   "name": "Particles",
+   "category": "effects",
+   "scope": "shot",
+   "what": "Floating dust, sparks or magic particles.",
+   "prompt": "glowing particles drifting through the air"
+  },
+  {
+   "id": "argus",
+   "name": "Argus",
+   "category": "effects",
+   "scope": "shot",
+   "what": "The frame fills with many physical eyes on a body, creature or city.",
+   "prompt": "dozens of physical watching eyes covering the surfaces"
+  },
+  {
+   "id": "sticker-peel",
+   "name": "Sticker Peel",
+   "category": "effects",
+   "scope": "shot",
+   "what": "Part of the image peels away like a sticker.",
+   "prompt": "the image peels away like a sticker revealing another layer"
+  },
+  {
+   "id": "selfie-twin",
+   "name": "Selfie Twin",
+   "category": "effects",
+   "scope": "shot",
+   "what": "Same person twice in a wide, arm's-length selfie frame.",
+   "prompt": "arm's-length wide selfie with the same person appearing twice, one copy closer to the lens"
+  },
+  {
+   "id": "bubbles",
+   "name": "Bubbles",
+   "category": "effects",
+   "scope": "shot",
+   "what": "Bubbles float through or encase the scene.",
+   "prompt": "iridescent bubbles floating through the scene"
+  },
+  {
+   "id": "match-cut",
+   "name": "Match Cut",
+   "category": "editing",
+   "scope": "edit",
+   "what": "Cut between two shots linked by similar shape, action or idea.",
+   "prompt": "match cut"
+  },
+  {
+   "id": "graphic-match",
+   "name": "Graphic Match",
+   "category": "editing",
+   "scope": "edit",
+   "what": "Cut matched on shape or composition.",
+   "prompt": "graphic match cut on a matching shape"
+  },
+  {
+   "id": "match-on-action",
+   "name": "Match on Action",
+   "category": "editing",
+   "scope": "edit",
+   "what": "Cut during a movement so it continues seamlessly.",
+   "prompt": "cut on action, the movement continuing into the next shot"
+  },
+  {
+   "id": "jump-cut",
+   "name": "Jump Cut",
+   "category": "editing",
+   "scope": "edit",
+   "what": "Abrupt jump forward in time within the same framing.",
+   "prompt": "jump cut, abrupt time skip within the same framing"
+  },
+  {
+   "id": "smash-cut",
+   "name": "Smash Cut",
+   "category": "editing",
+   "scope": "edit",
+   "what": "Sudden jarring cut from one scene to a contrasting one.",
+   "prompt": "smash cut to a sharply contrasting scene"
+  },
+  {
+   "id": "dissolve",
+   "name": "Dissolve",
+   "category": "editing",
+   "scope": "edit",
+   "what": "One shot fades into the next.",
+   "prompt": "slow dissolve into the next shot"
+  },
+  {
+   "id": "fade-in-fade-out",
+   "name": "Fade In / Fade Out",
+   "category": "editing",
+   "scope": "edit",
+   "what": "Image fades from or to black.",
+   "prompt": "fade to black"
+  },
+  {
+   "id": "wipe",
+   "name": "Wipe",
+   "category": "editing",
+   "scope": "edit",
+   "what": "One shot pushes the other off the screen.",
+   "prompt": "wipe transition"
+  },
+  {
+   "id": "iris",
+   "name": "Iris",
+   "category": "editing",
+   "scope": "edit",
+   "what": "Circular closing or opening of the frame.",
+   "prompt": "iris closing in on the subject"
+  },
+  {
+   "id": "cross-cutting",
+   "name": "Cross-Cutting",
+   "category": "editing",
+   "scope": "edit",
+   "what": "Alternating between simultaneous actions in different places.",
+   "prompt": "cross-cutting between two simultaneous actions"
+  },
+  {
+   "id": "split-screen",
+   "name": "Split Screen",
+   "category": "editing",
+   "scope": "edit",
+   "what": "Two or more images side by side.",
+   "prompt": "split screen showing both locations at once"
+  },
+  {
+   "id": "montage",
+   "name": "Montage",
+   "category": "editing",
+   "scope": "edit",
+   "what": "Series of short shots compressing time or ideas.",
+   "prompt": "rapid montage of short shots"
+  },
+  {
+   "id": "axial-cut",
+   "name": "Axial Cut",
+   "category": "editing",
+   "scope": "edit",
+   "what": "Cut straight in or out along the camera axis.",
+   "prompt": "axial cut straight in along the lens axis"
+  },
+  {
+   "id": "invisible-cut",
+   "name": "Invisible Cut",
+   "category": "editing",
+   "scope": "edit",
+   "what": "Hidden cut through darkness, a wipe-by or whip so the shot seems continuous.",
+   "prompt": "invisible cut hidden in a passing dark foreground"
+  },
+  {
+   "id": "j-cut-l-cut-visual-setup",
+   "name": "J-Cut / L-Cut (Visual Setup)",
+   "category": "editing",
+   "scope": "edit",
+   "what": "Sound leads or trails the picture across a cut.",
+   "prompt": "audio of the next scene begins before the picture cuts"
+  },
+  {
+   "id": "crash-cut",
+   "name": "Crash Cut",
+   "category": "editing",
+   "scope": "edit",
+   "what": "Instant cut on a loud moment for shock.",
+   "prompt": "crash cut on the impact"
+  },
+  {
+   "id": "flash-cut",
+   "name": "Flash Cut",
+   "category": "editing",
+   "scope": "edit",
+   "what": "Very brief inserted frames, like a flashback or memory flash.",
+   "prompt": "split-second flash cut of a memory"
+  },
+  {
+   "id": "match-motion",
+   "name": "Match Motion",
+   "category": "editing",
+   "scope": "edit",
+   "what": "Movement in one shot continues in the next shot's motion.",
+   "prompt": "motion continues seamlessly across the cut"
+  },
+  {
+   "id": "match-split",
+   "name": "Match Split",
+   "category": "editing",
+   "scope": "edit",
+   "what": "Two panes shown together with a line or movement running unbroken across the seam.",
+   "prompt": "two side-by-side panes with the horizon line continuing unbroken across the seam"
+  },
+  {
+   "id": "quick-cuts",
+   "name": "Quick Cuts",
+   "category": "editing",
+   "scope": "edit",
+   "what": "Rapid succession of short shots for energy.",
+   "prompt": "rapid quick cuts"
+  },
+  {
+   "id": "set-transition",
+   "name": "Set Transition",
+   "category": "editing",
+   "scope": "edit",
+   "what": "Camera keeps moving while the set itself transforms into a new location.",
+   "prompt": "the camera keeps moving while the walls slide away and the set transforms into a new location"
+  },
+  {
+   "id": "transitions",
+   "name": "Transitions",
+   "category": "editing",
+   "scope": "edit",
+   "what": "Any creative device linking two shots or scenes.",
+   "prompt": "creative transition linking the two scenes"
+  },
+  {
+   "id": "fragments",
+   "name": "Fragments",
+   "category": "editing",
+   "scope": "edit",
+   "what": "An action shown only through partial shots (hands, reaction, aftermath), never the key contact.",
+   "prompt": "the action shown only in fragments: a hand, a reaction, the aftermath, never the moment of contact"
+  },
+  {
+   "id": "rain",
+   "name": "Rain",
+   "category": "atmosphere",
+   "scope": "look",
+   "what": "Falling rain, best backlit so drops read.",
+   "prompt": "heavy rain, backlit so every drop catches the light"
+  },
+  {
+   "id": "fog",
+   "name": "Fog",
+   "category": "atmosphere",
+   "scope": "look",
+   "what": "Dense fog reducing visibility.",
+   "prompt": "dense fog swallowing the background"
+  },
+  {
+   "id": "mist",
+   "name": "Mist",
+   "category": "atmosphere",
+   "scope": "look",
+   "what": "Light low-lying mist.",
+   "prompt": "light mist hanging low over the ground"
+  },
+  {
+   "id": "atmospheric-haze",
+   "name": "Atmospheric Haze",
+   "category": "atmosphere",
+   "scope": "look",
+   "what": "Thin haze that softens and reveals light beams.",
+   "prompt": "thin atmospheric haze softening the light"
+  },
+  {
+   "id": "smoke",
+   "name": "Smoke",
+   "category": "atmosphere",
+   "scope": "look",
+   "what": "Drifting smoke in the scene.",
+   "prompt": "drifting smoke curling through the light"
+  },
+  {
+   "id": "dust-motes",
+   "name": "Dust Motes",
+   "category": "atmosphere",
+   "scope": "look",
+   "what": "Dust particles floating in a beam of light.",
+   "prompt": "dust motes floating in the beam of light"
+  },
+  {
+   "id": "steam",
+   "name": "Steam",
+   "category": "atmosphere",
+   "scope": "look",
+   "what": "Rising steam from food, vents or bodies.",
+   "prompt": "steam rising into the light"
+  },
+  {
+   "id": "snow",
+   "name": "Snow",
+   "category": "atmosphere",
+   "scope": "look",
+   "what": "Falling or settled snow.",
+   "prompt": "snow falling softly"
+  },
+  {
+   "id": "wet-down",
+   "name": "Wet-Down",
+   "category": "atmosphere",
+   "scope": "look",
+   "what": "Streets or surfaces wet for reflections.",
+   "prompt": "wet streets reflecting the lights"
+  },
+  {
+   "id": "sparks-and-embers",
+   "name": "Sparks and Embers",
+   "category": "atmosphere",
+   "scope": "look",
+   "what": "Flying sparks or glowing embers.",
+   "prompt": "sparks and glowing embers drifting upward"
+  },
+  {
+   "id": "dust-and-sand",
+   "name": "Dust and Sand",
+   "category": "atmosphere",
+   "scope": "look",
+   "what": "Blowing dust or sand (harmattan, desert).",
+   "prompt": "blowing dust and sand in the wind"
+  },
+  {
+   "id": "underwater",
+   "name": "Underwater",
+   "category": "atmosphere",
+   "scope": "look",
+   "what": "Scene beneath water with caustics and floating motion.",
+   "prompt": "underwater, rippling caustic light and floating movement"
+  },
+  {
+   "id": "ocean",
+   "name": "Ocean",
+   "category": "atmosphere",
+   "scope": "look",
+   "what": "Sea surface, waves and spray.",
+   "prompt": "rolling ocean waves and sea spray"
+  },
+  {
+   "id": "film-noir",
+   "name": "Film Noir",
+   "category": "genre-looks",
+   "scope": "look",
+   "what": "1940s black-and-white crime: hard shadows, venetian blinds, fatalism.",
+   "prompt": "classic film noir, black-and-white, hard shadows and venetian-blind light"
+  },
+  {
+   "id": "neo-noir",
+   "name": "Neo-Noir",
+   "category": "genre-looks",
+   "scope": "look",
+   "what": "Modern noir in colour: neon, rain, moral murk.",
+   "prompt": "neo-noir, neon-lit rainy streets, deep shadows"
+  },
+  {
+   "id": "german-expressionism",
+   "name": "German Expressionism",
+   "category": "genre-looks",
+   "scope": "look",
+   "what": "Distorted sets, stark shadows, psychological horror.",
+   "prompt": "German Expressionist style, angular distorted sets and stark painted shadows"
+  },
+  {
+   "id": "giallo",
+   "name": "Giallo",
+   "category": "genre-looks",
+   "scope": "look",
+   "what": "Italian thriller: saturated reds and blues, stylised suspense.",
+   "prompt": "giallo style, saturated red and blue lighting, stylised suspense"
+  },
+  {
+   "id": "spaghetti-western",
+   "name": "Spaghetti Western",
+   "category": "genre-looks",
+   "scope": "look",
+   "what": "Extreme close-ups of eyes, vast wides, sun-bleached dust.",
+   "prompt": "spaghetti western style, extreme close-ups of squinting eyes and sun-bleached vistas"
+  },
+  {
+   "id": "found-footage",
+   "name": "Found Footage",
+   "category": "genre-looks",
+   "scope": "look",
+   "what": "Amateur in-world camera, shaky and raw.",
+   "prompt": "found-footage look, shaky handheld consumer camera"
+  },
+  {
+   "id": "cinema-verite",
+   "name": "Cinéma Vérité",
+   "category": "genre-looks",
+   "scope": "look",
+   "what": "Observational, unstaged documentary realism.",
+   "prompt": "cinéma vérité, observational handheld realism"
+  },
+  {
+   "id": "french-new-wave",
+   "name": "French New Wave",
+   "category": "genre-looks",
+   "scope": "look",
+   "what": "Playful jump cuts, natural light, street shooting.",
+   "prompt": "French New Wave style, natural light, handheld street shooting"
+  },
+  {
+   "id": "wuxia",
+   "name": "Wuxia",
+   "category": "genre-looks",
+   "scope": "look",
+   "what": "Graceful martial-arts fantasy with flowing fabric and flight.",
+   "prompt": "wuxia style, graceful wire-work combat and flowing robes"
+  },
+  {
+   "id": "tech-noir",
+   "name": "Tech Noir",
+   "category": "genre-looks",
+   "scope": "look",
+   "what": "Dark sci-fi noir with technology and neon.",
+   "prompt": "tech-noir, dark futuristic streets and glowing screens"
+  },
+  {
+   "id": "southern-gothic",
+   "name": "Southern Gothic",
+   "category": "genre-looks",
+   "scope": "look",
+   "what": "Decaying rural grandeur, heat and dread.",
+   "prompt": "Southern Gothic, decaying mansion, humid heat and dread"
+  },
+  {
+   "id": "cosmic-horror",
+   "name": "Cosmic Horror",
+   "category": "genre-looks",
+   "scope": "look",
+   "what": "Vast incomprehensible scale and dread.",
+   "prompt": "cosmic horror, vast incomprehensible shapes looming in the sky"
+  },
+  {
+   "id": "vaporwave",
+   "name": "Vaporwave",
+   "category": "genre-looks",
+   "scope": "look",
+   "what": "Retro-digital pastel pinks, purples and glitch nostalgia.",
+   "prompt": "vaporwave aesthetic, pastel pink and purple, retro digital glitch"
+  },
+  {
+   "id": "documentary",
+   "name": "Documentary",
+   "category": "genre-looks",
+   "scope": "look",
+   "what": "Real-world, unvarnished look.",
+   "prompt": "documentary realism"
+  },
+  {
+   "id": "blockbuster-gloss",
+   "name": "Blockbuster Gloss",
+   "category": "genre-looks",
+   "scope": "look",
+   "what": "Polished big-budget sheen, epic scale.",
+   "prompt": "glossy blockbuster look, epic scale and polished highlights"
+  },
+  {
+   "id": "arthouse",
+   "name": "Arthouse",
+   "category": "genre-looks",
+   "scope": "look",
+   "what": "Contemplative, composed, unconventional.",
+   "prompt": "arthouse style, contemplative composed frames"
+  },
+  {
+   "id": "animation",
+   "name": "Animation",
+   "category": "genre-looks",
+   "scope": "look",
+   "what": "Animated rather than live-action.",
+   "prompt": "animated style"
+  },
+  {
+   "id": "bts",
+   "name": "BTS",
+   "category": "genre-looks",
+   "scope": "look",
+   "what": "Behind-the-scenes look showing crew and gear.",
+   "prompt": "behind-the-scenes look, crew and lights visible"
+  },
+  {
+   "id": "dreamcore",
+   "name": "Dreamcore",
+   "category": "genre-looks",
+   "scope": "look",
+   "what": "Soft, eerie, nostalgic dreamlike spaces.",
+   "prompt": "dreamcore, soft eerie nostalgic dreamlike space"
+  },
+  {
+   "id": "dystopian",
+   "name": "Dystopian",
+   "category": "genre-looks",
+   "scope": "look",
+   "what": "Oppressive, decayed future world.",
+   "prompt": "dystopian world, oppressive concrete and decay"
+  },
+  {
+   "id": "magical-realism",
+   "name": "Magical Realism",
+   "category": "genre-looks",
+   "scope": "look",
+   "what": "Ordinary reality with quietly impossible elements.",
+   "prompt": "magical realism, an ordinary scene with one quietly impossible element"
+  },
+  {
+   "id": "maximalism",
+   "name": "Maximalism",
+   "category": "genre-looks",
+   "scope": "look",
+   "what": "Dense, colourful, overflowing frames.",
+   "prompt": "maximalist frame dense with colour, pattern and objects"
+  },
+  {
+   "id": "photography",
+   "name": "Photography",
+   "category": "genre-looks",
+   "scope": "look",
+   "what": "Still-photo aesthetic in motion.",
+   "prompt": "still-photography aesthetic"
+  },
+  {
+   "id": "pixel-art",
+   "name": "Pixel Art",
+   "category": "genre-looks",
+   "scope": "look",
+   "what": "Low-resolution pixel graphics.",
+   "prompt": "pixel-art style, low-resolution blocky pixels"
+  },
+  {
+   "id": "stylistic-suck",
+   "name": "Stylistic Suck",
+   "category": "genre-looks",
+   "scope": "look",
+   "what": "Deliberately amateurish, low-budget aesthetic used as style.",
+   "prompt": "deliberately amateurish low-budget aesthetic used as style"
+  },
+  {
+   "id": "video-game",
+   "name": "Video Game",
+   "category": "genre-looks",
+   "scope": "look",
+   "what": "Looks like gameplay footage or a game cutscene.",
+   "prompt": "video-game look, third-person gameplay camera and UI-like framing"
+  },
+  {
+   "id": "weirdcore",
+   "name": "Weirdcore",
+   "category": "genre-looks",
+   "scope": "look",
+   "what": "Unsettling, surreal, low-fi internet aesthetic.",
+   "prompt": "weirdcore, unsettling surreal low-fi imagery"
+  },
+  {
+   "id": "agamemnon",
+   "name": "Agamemnon",
+   "category": "viral-looks",
+   "scope": "look",
+   "what": "Mythic tragic portrait lit to look cast in antique bronze: hard side or back sun, warm bronze bounce, dusky sky.",
+   "prompt": "the figure lit like an antique bronze statue: hard sidelight, warm bronze bounce, ominous dusky sky, locked-off 35-50mm at eye level"
+  },
+  {
+   "id": "ink-riot",
+   "name": "Ink Riot",
+   "category": "viral-looks",
+   "scope": "look",
+   "what": "Sharp portrait surrounded by swirling, dripping, bursting ink in the air.",
+   "prompt": "black and coloured ink swirls, drips and bursts through the air around a sharp, steady face, practical lamp key light"
+  },
+  {
+   "id": "fallen-angel",
+   "name": "Fallen Angel",
+   "category": "viral-looks",
+   "scope": "look",
+   "what": "Low-key portrait in a church nave or cliff, a hard dusty shaft of light; wings only suggested.",
+   "prompt": "low-key portrait in a church nave lit by a hard dusty shaft from a high window, wings only suggested by torn pale fabric and shadow"
+  },
+  {
+   "id": "fairytale-castle",
+   "name": "Fairytale Castle",
+   "category": "viral-looks",
+   "scope": "look",
+   "what": "Storybook castle setting with soft magical light.",
+   "prompt": "storybook fairytale castle with soft magical light and drifting sparkles",
+   "interpreted": true
+  },
+  {
+   "id": "comic",
+   "name": "Comic",
+   "category": "viral-looks",
+   "scope": "look",
+   "what": "Comic-book panel look with inked lines and halftone colour.",
+   "prompt": "comic-book look with bold inked outlines and halftone colour",
+   "interpreted": true
+  },
+  {
+   "id": "cold-vision",
+   "name": "Cold Vision",
+   "category": "viral-looks",
+   "scope": "look",
+   "what": "Either a frozen blue world with visible breath and ice, or a thermal false-colour overlay; predatory mood.",
+   "prompt": "frozen cold-blue world, visible breath and ice, harsh winter light, tense hunting mood"
+  },
+  {
+   "id": "casual-monster-slayer",
+   "name": "Casual Monster Slayer",
+   "category": "viral-looks",
+   "scope": "look",
+   "what": "Ordinary person handles a dragon or monster like a routine errand; flat everyday light, deadpan comedy.",
+   "prompt": "an ordinary person in everyday clothes casually handles a monster like a routine errand, flat everyday light, documentary 35mm framing, deadpan"
+  },
+  {
+   "id": "mighty-fighter",
+   "name": "Mighty Fighter",
+   "category": "viral-looks",
+   "scope": "look",
+   "what": "Heroic fighter pose with dramatic action energy.",
+   "prompt": "heroic fighter in a powerful stance, dramatic rim light and kicked-up dust",
+   "interpreted": true
+  },
+  {
+   "id": "canvas",
+   "name": "Canvas",
+   "category": "viral-looks",
+   "scope": "look",
+   "what": "The scene looks painted on textured canvas.",
+   "prompt": "the scene rendered as a painting on textured canvas",
+   "interpreted": true
+  },
+  {
+   "id": "pigeons",
+   "name": "Pigeons",
+   "category": "viral-looks",
+   "scope": "look",
+   "what": "Steady person in a plaza as a dense flock of pigeons erupts around them.",
+   "prompt": "a dense flock of pigeons erupts around a still person in a city plaza, wings filling the frame, low wide 24-35mm, hard sunlight"
+  },
+  {
+   "id": "superstar",
+   "name": "Superstar",
+   "category": "viral-looks",
+   "scope": "look",
+   "what": "Polished cover-style glamour portrait with spotlight confidence.",
+   "prompt": "polished cover-style portrait at 85mm, soft flattering key, bright catchlights, hints of a flash wall behind"
+  },
+  {
+   "id": "pearl-earring",
+   "name": "Pearl Earring",
+   "category": "viral-looks",
+   "scope": "look",
+   "what": "Dutch Golden Age portrait look: dark background, soft window light, a turn of the head over the shoulder.",
+   "prompt": "Dutch Golden Age portrait style: dark background, soft north-window light, the subject glancing back over the shoulder",
+   "interpreted": true
+  },
+  {
+   "id": "lsd",
+   "name": "LSD",
+   "category": "viral-looks",
+   "scope": "look",
+   "what": "Hallucinatory trails, ghosted edges, over-saturated practicals and rippling walls around a readable person.",
+   "prompt": "light trails and ghosted edges, over-saturated coloured practicals, walls rippling, the person still readable"
+  },
+  {
+   "id": "blue-depth",
+   "name": "Blue Depth",
+   "category": "viral-looks",
+   "scope": "look",
+   "what": "Depth turns into deepening cyan; a small figure against a blue gradient.",
+   "prompt": "distance sinks into deepening cyan while near elements stay pale, a small figure against the blue gradient"
+  },
+  {
+   "id": "knights-diary",
+   "name": "Knight's Diary",
+   "category": "viral-looks",
+   "scope": "look",
+   "what": "Gritty medieval-manuscript look: gold-leaf highlights, worn iron, mud-stained cloth, weary face.",
+   "prompt": "medieval manuscript look with gold-leaf highlights, worn iron and mud-stained cloth, locked-off eye-level 35-50mm, somber earthy mood"
+  },
+  {
+   "id": "2000s-paparazzi",
+   "name": "2000s Paparazzi",
+   "category": "viral-looks",
+   "scope": "look",
+   "what": "Early-2000s tabloid snapshot: harsh on-camera flash, red-eye warmth, candid grab.",
+   "prompt": "2000s paparazzi snapshot, harsh direct on-camera flash, candid grabbed moment",
+   "interpreted": true
+  },
+  {
+   "id": "dolphin-ride",
+   "name": "Dolphin Ride",
+   "category": "viral-looks",
+   "scope": "look",
+   "what": "The subject rides a dolphin through the sea.",
+   "prompt": "the subject rides on a dolphin's back skimming through sparkling sea",
+   "interpreted": true
+  },
+  {
+   "id": "multiverse",
+   "name": "Multiverse",
+   "category": "viral-looks",
+   "scope": "look",
+   "what": "Many versions of the subject across different worlds or styles.",
+   "prompt": "multiple versions of the subject across different worlds, splitting and repeating",
+   "interpreted": true
+  },
+  {
+   "id": "skatedog",
+   "name": "Skatedog",
+   "category": "viral-looks",
+   "scope": "look",
+   "what": "A dog riding a skateboard.",
+   "prompt": "a dog riding a skateboard down the street, low tracking camera",
+   "interpreted": true
+  },
+  {
+   "id": "sketch",
+   "name": "Sketch",
+   "category": "viral-looks",
+   "scope": "look",
+   "what": "Pencil-sketch drawing look.",
+   "prompt": "the scene rendered as a pencil sketch",
+   "interpreted": true
+  },
+  {
+   "id": "monet-muse",
+   "name": "Monet Muse",
+   "category": "viral-looks",
+   "scope": "look",
+   "what": "Impressionist painting look with dappled brushwork.",
+   "prompt": "impressionist painting look with soft dappled brushstrokes",
+   "interpreted": true
+  },
+  {
+   "id": "akrill",
+   "name": "Akrill",
+   "category": "viral-looks",
+   "scope": "look",
+   "what": "Subject coated in thick glossy plastic-like paint with ridges and poster edges; pop and playful.",
+   "prompt": "the subject coated in thick glossy acrylic-like paint with raised ridges and saturated poster colours, hard key catching wet highlights"
+  },
+  {
+   "id": "magazine",
+   "name": "Magazine",
+   "category": "viral-looks",
+   "scope": "look",
+   "what": "Fashion magazine cover or editorial look.",
+   "prompt": "high-fashion magazine editorial look",
+   "interpreted": true
+  },
+  {
+   "id": "lost-in-a-book",
+   "name": "Lost in a Book",
+   "category": "viral-looks",
+   "scope": "look",
+   "what": "The subject inside the pages of a book or a paper world.",
+   "prompt": "the subject wandering inside the pages of an open book",
+   "interpreted": true
+  },
+  {
+   "id": "penguin-ride",
+   "name": "Penguin Ride",
+   "category": "viral-looks",
+   "scope": "look",
+   "what": "The subject rides a penguin across ice.",
+   "prompt": "the subject rides a penguin sliding across the ice",
+   "interpreted": true
+  },
+  {
+   "id": "3d-render",
+   "name": "3D Render",
+   "category": "viral-looks",
+   "scope": "look",
+   "what": "Clean CGI render look.",
+   "prompt": "clean 3D-render look",
+   "interpreted": true
+  },
+  {
+   "id": "action-figure",
+   "name": "Action Figure",
+   "category": "viral-looks",
+   "scope": "look",
+   "what": "The subject as a plastic action figure in packaging.",
+   "prompt": "the subject as a plastic action figure inside blister packaging",
+   "interpreted": true
+  },
+  {
+   "id": "orbital-presence",
+   "name": "Orbital Presence",
+   "category": "viral-looks",
+   "scope": "look",
+   "what": "Small figure floating in black space above a curved planet, harsh unfiltered sunlight.",
+   "prompt": "a small figure floating in black space above a curved planet, harsh unfiltered sunlight, wide locked-off shot"
+  },
+  {
+   "id": "acid",
+   "name": "Acid",
+   "category": "viral-looks",
+   "scope": "look",
+   "what": "Acid-bright, psychedelic neon colours.",
+   "prompt": "acid-bright psychedelic neon colours",
+   "interpreted": true
+  },
+  {
+   "id": "noir",
+   "name": "Noir",
+   "category": "viral-looks",
+   "scope": "look",
+   "what": "Stylised black-and-white noir portrait.",
+   "prompt": "stylised black-and-white noir portrait with hard shadow",
+   "interpreted": true
+  },
+  {
+   "id": "race-track",
+   "name": "Race Track",
+   "category": "viral-looks",
+   "scope": "look",
+   "what": "High-speed motorsport look on a race track.",
+   "prompt": "high-speed race-track action, low camera, motion-blurred tarmac",
+   "interpreted": true
+  },
+  {
+   "id": "flash-comic",
+   "name": "Flash Comic",
+   "category": "viral-looks",
+   "scope": "look",
+   "what": "Speed-line comic look with bold flashes.",
+   "prompt": "comic-book speed lines and bold flash bursts",
+   "interpreted": true
+  },
+  {
+   "id": "paper",
+   "name": "Paper",
+   "category": "viral-looks",
+   "scope": "look",
+   "what": "The world made of folded and cut paper.",
+   "prompt": "the world made of folded and cut paper",
+   "interpreted": true
+  },
+  {
+   "id": "random-glow",
+   "name": "Random Glow",
+   "category": "viral-looks",
+   "scope": "look",
+   "what": "Sharp face while irregular coloured glowing orbs and analog light leaks drift across frame.",
+   "prompt": "irregular coloured glowing orbs and analog light leaks drift across a static frame, the face sharp and readable"
+  },
+  {
+   "id": "toxic",
+   "name": "Toxic",
+   "category": "viral-looks",
+   "scope": "look",
+   "what": "Sickly green-yellow haze over wet industrial ground, fumes backlit as visible poison.",
+   "prompt": "sickly green and yellow haze over wet industrial ground, backlit fumes, a figure in frame, locked-off 35mm"
+  },
+  {
+   "id": "broken-mirror",
+   "name": "Broken Mirror",
+   "category": "viral-looks",
+   "scope": "look",
+   "what": "The subject seen in fractured mirror shards.",
+   "prompt": "the subject reflected across fractured mirror shards",
+   "interpreted": true
+  },
+  {
+   "id": "hand-paint",
+   "name": "Hand Paint",
+   "category": "viral-looks",
+   "scope": "look",
+   "what": "Hand-painted look with visible brushwork.",
+   "prompt": "hand-painted look with visible brushwork",
+   "interpreted": true
+  },
+  {
+   "id": "lava",
+   "name": "Lava",
+   "category": "viral-looks",
+   "scope": "look",
+   "what": "Molten lava surroundings with glowing orange heat.",
+   "prompt": "glowing molten lava, orange heat light and rising embers",
+   "interpreted": true
+  },
+  {
+   "id": "marble",
+   "name": "Marble",
+   "category": "viral-looks",
+   "scope": "look",
+   "what": "The subject as a carved marble statue.",
+   "prompt": "the subject as a carved white marble statue",
+   "interpreted": true
+  },
+  {
+   "id": "modern",
+   "name": "Modern",
+   "category": "viral-looks",
+   "scope": "look",
+   "what": "Sparse architecture-first frame: a tiny figure among glass planes, hard daylight, grey palette.",
+   "prompt": "a single small figure dwarfed by glass planes in an empty modern space, hard daylight, restrained grey palette, locked-off 35mm"
+  },
+  {
+   "id": "puffin-ride",
+   "name": "Puffin Ride",
+   "category": "viral-looks",
+   "scope": "look",
+   "what": "The subject rides a puffin over the sea cliffs.",
+   "prompt": "the subject rides a puffin flying over sea cliffs",
+   "interpreted": true
+  },
+  {
+   "id": "origami",
+   "name": "Origami",
+   "category": "viral-looks",
+   "scope": "look",
+   "what": "Subjects and world folded from paper.",
+   "prompt": "everything folded from origami paper",
+   "interpreted": true
+  },
+  {
+   "id": "two-color",
+   "name": "Two Color",
+   "category": "viral-looks",
+   "scope": "look",
+   "what": "Image reduced to two colours.",
+   "prompt": "two-colour duotone image",
+   "interpreted": true
+  },
+  {
+   "id": "ultraviolet",
+   "name": "Ultraviolet",
+   "category": "viral-looks",
+   "scope": "look",
+   "what": "UV blacklight glow with fluorescent colours.",
+   "prompt": "ultraviolet blacklight glow, fluorescent colours",
+   "interpreted": true
+  }
+ ]
+}

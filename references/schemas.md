@@ -95,11 +95,13 @@ Complete working examples: `examples/nollywood/` (bible, scenes, beats, script),
     "environment_id": "study_night", "time_of_day": "night", "lighting_recipe": "…", "mood": "…",
     "active_character_ids": ["adaeze"], "character_outfits": {"adaeze": "adaeze_mourning"},
     "active_prop_ids": ["forged_will"], "dramatic_function": "hook", "hook_candidate": false,
+    "look": ["low-key-lighting", "atmospheric-haze", "warm-amber"],
     "cuts": [{
       "panel": 1, "position": "top-left", "start": 0.0, "end": 3.8, "time_range": "0.0s-3.8s",
       "word_budget": 9, "shot_size": "Wide", "angle": "eye-level", "lens_mm": 32,
       "movement": "slow push-in", "action": "…", "eyeline": "…", "micro_expression": "…",
       "audio_mode": "on_camera | silent_reaction | offscreen_vo | narration | song | ambient",
+      "techniques": ["dolly-in", "rembrandt-lighting", "85mm-portrait"],
       "speaker_id": "adaeze", "speech_text": "…", "language": "English", "delivery": "…", "sfx": "…"
     }]
   }]

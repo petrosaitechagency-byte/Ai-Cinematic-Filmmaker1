@@ -11,6 +11,8 @@ from __future__ import annotations
 
 from typing import Any
 
+from . import techniques as tech
+
 # ---------------------------------------------------------------- shared helpers
 
 QUALITY_STILL = (
@@ -149,6 +151,9 @@ def camera_of(cut: dict[str, Any]) -> str:
         bits.append(f"{cut['lens_mm']}mm lens")
     if cut.get("movement"):
         bits.append(cut["movement"])
+    extra = tech.phrases(cut.get("techniques"))
+    if extra:
+        bits.append(extra)
     return ", ".join(bits)
 
 
@@ -198,6 +203,9 @@ def continuity_line(beat: dict[str, Any], bible: dict[str, Any]) -> str:
         bits.append(f"Light: {tod or ''}{', ' if tod and light else ''}{light or ''}")
     if wear:
         bits.append("Wardrobe: " + "; ".join(wear))
+    look = tech.phrases(beat.get("look"))
+    if look:
+        bits.append("Scene look: " + look)
     return ". ".join(bits) + ("." if bits else "")
 
 
@@ -295,6 +303,11 @@ def video_prompt(beat: dict[str, Any], bible: dict[str, Any], spec: dict[str, An
         tail = f"Look: {style}. {frame} {EYELINE} {LIPSYNC} {PROSODY} {audio_boundary(beat, music_allowed)}"
         prompt = " ".join(x.strip() for x in [head] + lines + [tail] if x.strip())
 
+    for c in cuts:
+        for note in tech.edit_notes(c.get("techniques")):
+            post_notes.append(f"Edit, shot {c['panel']}: {note}")
+    for note in tech.edit_notes(beat.get("look")):
+        post_notes.append(f"Edit, whole beat: {note}")
     words = sum(len((c.get("speech_text") or "").split()) for c in cuts)
     budget = sum(int(c.get("word_budget") or 0) for c in cuts)
     if budget and words > budget * 1.2:
